@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'BPG Nino Mtavruli', -webkit-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif, apple-system;
+}

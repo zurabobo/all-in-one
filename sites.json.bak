@@ -1,0 +1,3172 @@
+{
+  "categories": [
+    {
+      "slug": "sports",
+      "name": "Спорт",
+      "description": "Лучшие сайты о спорте: новости, обзоры, статистика.",
+      "int": "home_sports",
+      "desc": "sport_description",
+      "logo": "/images/sports-logo1.png",
+      "bkglogo": "/images/sports-logobkg.png",
+      "sites": [
+        {
+          "id": 1,
+          "title": "FLASHSCORE.COM",
+          "description": "Онлайн-результаты спортивных матчей в реальном времени: футбол, теннис, баскетбол, хоккей и другие виды спорта.",
+          "intDesc": "id1_desc",
+          "url": "https://www.flashscore.com",
+          "logo": "/images/flashscore-logo.png",
+          "preview": "/images/flashscore-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "WHOSCORED.COM",
+          "description": "Футбольная статистика, рейтинги игроков и аналитика матчей — всё о футболе на одном сайте.",
+          "intDesc": "id2_desc",
+          "url": "https://www.whoscored.com",
+          "logo": "/images/whoscored-logo.png",
+          "preview": "/images/whoscored-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "LIVESCORE.COM",
+          "description": "Онлайн-результаты футбольных матчей, таблицы, расписания и новости — следите за игрой в реальном времени.",
+          "intDesc": "id3_desc",
+          "url": "https://www.livescore.com",
+          "logo": "/images/livescore-logo.png",
+          "preview": "/images/livescore-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "GE.BETSSON.SPORT",
+          "description": "Следите за любимыми командами: онлайн-счёт, расписания игр, турнирные таблицы и последние новости спорта.",
+          "intDesc": "id4_desc",
+          "url": "https://ge.betsson.sport/",
+          "logo": "/images/popsport-logo.png",
+          "preview": "/images/popsport-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "SPORTALL.GE",
+          "description": "Свежие спортивные новости, интервью, аналитика, результаты матчей и расписания турниров — всё о спорте на Sportall.ge.",
+          "intDesc": "id5_desc",
+          "url": "https://www.sportall.ge",
+          "logo": "/images/sportall-logo.png",
+          "preview": "/images/sportall-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "SPORTLINE.GE",
+          "description": "твой источник свежих спортивных новостей из Грузии и за её пределами. Новости в режиме реального времени, интервью, обзоры матчей.",
+          "intDesc": "id6_desc",
+          "url": "https://www.sportline.ge",
+          "logo": "/images/sportline-logo.png",
+          "preview": "/images/sportline-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "CROCO.GE",
+          "description": "грузинский спортивный информационный портал: свежие новости, обзоры, аналитика и статистика по футболу, баскетболу и другим видам спорта.",
+          "intDesc": "id7_desc",
+          "url": "https://www.croco.ge",
+          "logo": "/images/croco-logo.png",
+          "preview": "/images/croco-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "LEADERSPORT.GE",
+          "description": "Онлайн-портал о спорте: актуальные новости, обзоры матчей, интервью и статистика. Всё, что нужно болельщикам — в одном месте.",
+          "intDesc": "id8_desc",
+          "url": "https://www.leadersport.ge",
+          "logo": "/images/leadersport-logo.png",
+          "preview": "/images/leadersport-preview.png"
+        },
+        {
+          "id": 9,
+          "title": "CRYSTALSPORT.GE",
+          "description": "ведущий грузинский спортивный портал. Актуальные новости, видеообзоры и живые трансляции: футбол, баскетбол, теннис и другие виды спорта. Особое внимание — национальным лигам, достижениям грузинских спортсменов и международным событиям. Следи за последними результатами и аналитикой — всё в одном месте для любителей спорта.",
+          "intDesc": "id9_desc",
+          "url": "https://www.crystalsport.ge/",
+          "logo": "/images/crystalsport-logo.png",
+          "preview": "/images/crystalsport-preview.png"
+        },
+        {
+          "id": 10,
+          "title": "BAYERN.GE",
+          "description": "клубный портал грузинского фан-клуба «Мюнхен Бавария»: свежие новости, матчи, мультимедиа, статистика, история и состав — всё для настоящих болельщиков.",
+          "intDesc": "id10_desc",
+          "url": "https://bayern.ge/",
+          "logo": "/images/bayern-logo.png",
+          "preview": "/images/bayern-preview.png"
+        },
+        {
+          "id": 11,
+          "title": "FOOTBALLNEWS.GE",
+          "description": "ведущий грузинский портал о футболе: свежие новости, аналитику и видео о сборных, клубах и турнирах — от местных чемпионатов до Лиги чемпионов.",
+          "intDesc": "id11_desc",
+          "url": "https://footballnews.ge/",
+          "logo": "/images/footballnews-logo.png",
+          "preview": "/images/footballnews-preview.png"
+        },
+        {
+          "id": 12,
+          "title": "BELIVE.GE",
+          "description": "Грузинский спортивный медиа-портал: круглосуточные новости, видео и эксклюзивный контент (интервью, аналитика), партнерства с федерациями, контент для соцсетей.",
+          "intDesc": "id12_desc",
+          "url": "https://www.belive.ge/",
+          "logo": "/images/belive-logo.png",
+          "preview": "/images/belive-preview.png"
+        },
+        {
+          "id": 13,
+          "title": "SPORT.RU",
+          "description": "Крупный спортивный портал: свежие новости, аналитика, интервью и обзоры по футболу, хоккею, теннису, боксу и другим видам спорта.",
+          "intDesc": "id13_desc",
+          "url": "https://www.sport.ru",
+          "logo": "/images/sportru-logo.png",
+          "preview": "/images/sportru-preview.png"
+        },
+        {
+          "id": 14,
+          "title": "NEWS.SPORTBOX.RU",
+          "description": "Медиа-портал холдинга «Матч!»: прямые трансляции, статистика, расписания игр, аналитика и спортивный форум.",
+          "intDesc": "id14_desc",
+          "url": "https://news.sportbox.ru/",
+          "logo": "/images/sportbox-logo.png",
+          "preview": "/images/sportbox-preview.png"
+        },
+        {
+          "id": 15,
+          "title": "SPORT-EXPRESS.RU",
+          "description": "Один из крупнейших российских спортивных медиа: ежедневные новости, интервью, репортажи и аналитика по всем видам спорта.",
+          "intDesc": "id15_desc",
+          "url": "https://www.sport-express.ru",
+          "logo": "/images/sportexpress-logo.png",
+          "preview": "/images/sportexpress-preview.png"
+        },
+        {
+          "id": 16,
+          "title": "METARATINGS.RU",
+          "description": "Спортивный медиа-портал о ставках: прогнозы, инсайды, аналитика и статистика по футболу, хоккею, ММА и киберспорту.",
+          "intDesc": "id16_desc",
+          "url": "https://www.metaratings.ru",
+          "logo": "/images/metaratings-logo.png",
+          "preview": "/images/metaratings-preview.png"
+        },
+        {
+          "id": 17,
+          "title": "CHAMPIONAT.COM",
+          "description": "Один из самых популярных спортивных сайтов России: футбол, хоккей, баскетбол, теннис, ММА, трансляции и аналитика.",
+          "intDesc": "id17_desc",
+          "url": "https://www.championat.com",
+          "logo": "/images/championat-logo.png",
+          "preview": "/images/championat-preview.png"
+        },
+        {
+          "id": 18,
+          "title": "MATCHTV.RU",
+          "description": "Официальный сайт телеканала «Матч ТВ»: новости спорта, расписания матчей, трансляции и эксклюзивные материалы.",
+          "intDesc": "id18_desc",
+          "url": "https://matchtv.ru",
+          "logo": "/images/matchtv-logo.png",
+          "preview": "/images/matchtv-preview.png"
+        },
+        {
+          "id": 19,
+          "title": "SOCCER.RU",
+          "description": "Футбольный портал: новости, статистика, трансляции матчей, обсуждения и аналитика для любителей футбола.",
+          "intDesc": "id19_desc",
+          "url": "https://www.soccer.ru",
+          "logo": "/images/soccerru-logo.png",
+          "preview": "/images/soccerru-preview.png"
+        },
+        {
+          "id": 20,
+          "title": "SPORTS.RU",
+          "description": "Крупнейший спортивный портал в Рунете: новости, блоги, трансляции, статистика и большое комьюнити фанатов.",
+          "intDesc": "id20_desc",
+          "url": "https://www.sports.ru",
+          "logo": "/images/sports-ru-logo.png",
+          "preview": "/images/sports-ru-preview.png"
+        },
+        {
+          "id": 21,
+          "title": "PREMIERLIGA.RU",
+          "description": "Официальный сайт Российской футбольной Премьер-Лиги: расписания матчей, турнирные таблицы, новости и статистика.",
+          "intDesc": "id21_desc",
+          "url": "https://premierliga.ru",
+          "logo": "/images/rpl-logo.png",
+          "preview": "/images/rpl-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "movies",
+      "name": "Фильмы",
+      "description": "Сайты о фильмах и сериалах: рейтинги, трейлеры, отзывы.",
+      "logo": "/images/movies-logo.png",
+      "desc": "movies_description",
+      "bkglogo": "/images/movies-logobkg.png",
+      "int": "home_movies",
+      "sites": [
+        {
+          "id": 1,
+          "title": "GEOSAITEBI.TV",
+          "description": "Платформа Georgian films: новинки и сериалы на грузинском языке.",
+          "intDesc": "id1_desc",
+          "url": "https://geosaitebi.tv",
+          "logo": "/images/geosaitebi-logo.png",
+          "preview": "/images/geosaitebi-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "QARTULAD.IN",
+          "description": "Онлайн-кинотеатр на грузинском языке: фильмы и сериалы.",
+          "intDesc": "id2_desc",
+          "url": "https://qartulad.in",
+          "logo": "/images/qartulad-in-logo.png",
+          "preview": "/images/qartulad-in-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "ADJARANET.IN",
+          "description": "Грузинский сайт с обширной коллекцией фильмов и сериалов онлайн.",
+          "intDesc": "id3_desc",
+          "url": "https://adjaranet.in",
+          "logo": "/images/adjaranet-in-logo.png",
+          "preview": "/images/adjaranet-in-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "IMOVS.GE",
+          "description": "Онлайн-кинотеатр для грузинской аудитории: фильмы и сериалы.",
+          "intDesc": "id4_desc",
+          "url": "https://www.imovs.ge/",
+          "logo": "/images/imovies-logo.png",
+          "preview": "/images/imovies-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "GE.MOVIE",
+          "description": "Грузинско-язычный онлайн-кинотеатр: фильмы и сериалы на грузинском.",
+          "intDesc": "id5_desc",
+          "url": "https://ge.movie/",
+          "logo": "/images/gemovie-logo.png",
+          "preview": "/images/gemovie-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "KOREAMANIA.GE",
+          "description": "Платформа с фильмами и сериалами в Грузии.",
+          "intDesc": "id6_desc",
+          "url": "https://koreamania.ge/",
+          "logo": "/images/koreamania-logo.png",
+          "preview": "/images/koreamania-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "SRULAD.COM",
+          "description": "Онлайн-ресурс грузинских фильмов и сериалов.",
+          "intDesc": "id7_desc",
+          "url": "https://srulad.com",
+          "logo": "/images/srulad-com-logo.png",
+          "preview": "/images/srulad-com-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "MEGOGO.NET",
+          "description": "Международный стриминг-сервис с грузинским контентом и не только.",
+          "intDesc": "id8_desc",
+          "url": "https://megogo.net",
+          "logo": "/images/megogo-logo.png",
+          "preview": "/images/megogo-preview.png"
+        },
+        {
+          "id": 9,
+          "title": "UFASOFILMEBI.GE",
+          "description": "Грузинский сайт с бесплатными фильмами и сериалами онлайн.",
+          "intDesc": "id9_desc",
+          "url": "https://ufasofilmebi.ge/",
+          "logo": "/images/ufasofilmebi-logo.png",
+          "preview": "/images/ufasofilmebi-preview.png"
+        },
+        {
+          "id": 10,
+          "title": "CAVEA.PLUS",
+          "description": "Официальная платформа Cavea с онлайн-доступом к фильмам и сериалам.",
+          "intDesc": "id10_desc",
+          "url": "https://cavea.plus/ka/movies",
+          "logo": "/images/cavea-logo.png",
+          "preview": "/images/cavea-preview.png"
+        },
+        {
+          "id": 11,
+          "title": "GEOFILMS.NET",
+          "description": "Онлайн-библиотека фильмов и сериалов с грузинской локализацией.",
+          "intDesc": "id11_desc",
+          "url": "https://geofilms.net/",
+          "logo": "/images/geofilms-logo.png",
+          "preview": "/images/geofilms-preview.png"
+        },
+        {
+          "id": 12,
+          "title": "PFF.MOVIE.BLOG",
+          "description": "Авторский блог о фильмах: рецензии, подборки и обзоры.",
+          "intDesc": "id12_desc",
+          "url": "https://pff.movie.blog/",
+          "logo": "/images/pffmovie-logo.png",
+          "preview": "/images/pffmovie-preview.png"
+        },
+        {
+          "id": 13,
+          "title": "NETFLIX.COM",
+          "description": "Международный стриминг-гигант, доступен и в Грузии.",
+          "intDesc": "id13_desc",
+          "url": "https://netflix.com",
+          "logo": "/images/netflix-logo.png",
+          "preview": "/images/netflix-preview.png"
+        },
+        {
+          "id": 14,
+          "title": "IMDB.COM",
+          "description": "Крупнейшая международная база фильмов и сериалов: трейлеры, рейтинги, обзоры.",
+          "intDesc": "id14_desc",
+          "url": "https://www.imdb.com",
+          "logo": "/images/imdb-logo.png",
+          "preview": "/images/imdb-preview.png"
+        },
+        {
+          "id": 15,
+          "title": "ROTTENTOMATOES.COM",
+          "description": "Сайт-агрегатор рецензий критиков и зрителей на фильмы и сериалы.",
+          "intDesc": "id15_desc",
+          "url": "https://www.rottentomatoes.com",
+          "logo": "/images/rottentomatoes-logo.png",
+          "preview": "/images/rottentomatoes-preview.png"
+        },
+        {
+          "id": 16,
+          "title": "METACRITIC.COM",
+          "description": "Агрегатор оценок критиков и зрителей: фильмы, сериалы и игры.",
+          "intDesc": "id16_desc",
+          "url": "https://www.metacritic.com",
+          "logo": "/images/metacritic-logo.png",
+          "preview": "/images/metacritic-preview.png"
+        },
+        {
+          "id": 17,
+          "title": "LETTERBOXD.COM",
+          "description": "Сообщество киноманов: коллекции, обзоры, рейтинги фильмов.",
+          "intDesc": "id17_desc",
+          "url": "https://letterboxd.com",
+          "logo": "/images/letterboxd-logo.png",
+          "preview": "/images/letterboxd-preview.png"
+        },
+        {
+          "id": 18,
+          "title": "KINOGO.EC",
+          "description": "Популярный онлайн-кинотеатр: новинки фильмов и сериалов в хорошем качестве.",
+          "intDesc": "id18_desc",
+          "url": "https://kinogo.ec/",
+          "logo": "/images/kinogo-logo.png",
+          "preview": "/images/kinogo-preview.png"
+        },
+        {
+          "id": 19,
+          "title": "IVI.RU",
+          "description": "Российский онлайн-кинотеатр: фильмы, сериалы и мультфильмы в HD.",
+          "intDesc": "id19_desc",
+          "url": "https://www.ivi.ru/",
+          "logo": "/images/ivi-logo.png",
+          "preview": "/images/ivi-preview.png"
+        },
+        {
+          "id": 20,
+          "title": "REZKA.AG",
+          "description": "Один из самых популярных сайтов для просмотра фильмов и сериалов онлайн.",
+          "intDesc": "id20_desc",
+          "url": "https://rezka.ag/films/best/",
+          "logo": "/images/rezka-logo.png",
+          "preview": "/images/rezka-preview.png"
+        },
+        {
+          "id": 21,
+          "title": "START.RU",
+          "description": "Российский онлайн-кинотеатр с собственными сериалами и фильмами.",
+          "intDesc": "id21_desc",
+          "url": "https://start.ru/",
+          "logo": "/images/start-logo.png",
+          "preview": "/images/start-preview.png"
+        },
+        {
+          "id": 22,
+          "title": "ZETFLIX",
+          "description": "Сайт с онлайн-доступом к фильмам и сериалам.",
+          "intDesc": "id22_desc",
+          "url": "https://4sep.zet-flix.online/",
+          "logo": "/images/zetflix-logo.png",
+          "preview": "/images/zetflix-preview.png"
+        },
+        {
+          "id": 23,
+          "title": "LOSTFILM.TV",
+          "description": "Один из старейших русскоязычных сайтов с сериалами и фильмами онлайн.",
+          "intDesc": "id23_desc",
+          "url": "https://www.lostfilm.tv/",
+          "logo": "/images/lostfilm-logo.png",
+          "preview": "/images/lostfilm-preview.png"
+        },
+        {
+          "id": 24,
+          "title": "KINOPOISK.RU",
+          "description": "База фильмов и сериалов, рейтинги, отзывы, и стриминг-сервис.",
+          "intDesc": "id24_desc",
+          "url": "https://www.kinopoisk.ru",
+          "logo": "/images/kinopoisk-logo.png",
+          "preview": "/images/kinopoisk-preview.png"
+        },
+        {
+          "id": 25,
+          "title": "FILM.RU",
+          "description": "Новости кино и сериалов, трейлеры, обзоры и рецензии критиков.",
+          "intDesc": "id25_desc",
+          "url": "https://www.film.ru",
+          "logo": "/images/filmru-logo.png",
+          "preview": "/images/filmru-preview.png"
+        },
+        {
+          "id": 26,
+          "title": "KINO-TEATR.RU",
+          "description": "База данных о кино и театре: фильмы, сериалы, актёры, рецензии.",
+          "intDesc": "id26_desc",
+          "url": "https://www.kino-teatr.ru",
+          "logo": "/images/kinoteatr-logo.png",
+          "preview": "/images/kinoteatr-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "videos",
+      "name": "Видео",
+      "description": "Видеоплатформы для просмотра и загрузки контента: локальные сервисы, международные и российские альтернативы.",
+      "logo": "/images/videos-logo.png",
+      "desc": "videos_description",
+      "bkglogo": "/images/videos-logobkg.png",
+      "int": "home_videos",
+      "sites": [
+        {
+          "id": 1,
+          "title": "YOUTUBE.COM",
+          "description": "Самая популярная видеоплатформа, широко используемая и в Грузии.",
+          "intDesc": "id1_desc_videos",
+          "url": "https://www.youtube.com",
+          "logo": "/images/youtube-logo.png",
+          "preview": "/images/youtube-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "VIMEO.COM",
+          "description": "Платформа для творческих видеороликов и профессионального контента.",
+          "intDesc": "id2_desc_videos",
+          "url": "https://vimeo.com",
+          "logo": "/images/vimeo-logo.png",
+          "preview": "/images/vimeo-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "DAILYMOTION.COM",
+          "description": "Европейская видеоплатформа для публикации и просмотра разного видео.",
+          "intDesc": "id3_desc_videos",
+          "url": "https://www.dailymotion.com",
+          "logo": "/images/dailymotion-logo.png",
+          "preview": "/images/dailymotion-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "TWITCH.TV",
+          "description": "Крупнейшая платформа для видеостриминга игровых и live-контентов.",
+          "intDesc": "id4_desc_videos",
+          "url": "https://www.twitch.tv",
+          "logo": "/images/twitch-logo.png",
+          "preview": "/images/twitch-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "RUTUBE.RU",
+          "description": "Российская видеоплатформа: фильмы, сериалы, блоги и live-трансляции.",
+          "intDesc": "id5_desc_videos",
+          "url": "https://rutube.ru",
+          "logo": "/images/rutube-logo.png",
+          "preview": "/images/rutube-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "IVI.RU",
+          "description": "Российский онлайн-стриминг: фильмы, сериалы, мультики — лицензированный контент.",
+          "intDesc": "id6_desc_videos",
+          "url": "https://www.ivi.ru",
+          "logo": "/images/ivi-logo.png",
+          "preview": "/images/ivi-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "COUB.COM",
+          "description": "Русская платформа для коротких цикличных видео (до 10 секунд).",
+          "intDesc": "id7_desc_videos",
+          "url": "https://coub.com",
+          "logo": "/images/coub-logo.png",
+          "preview": "/images/coub-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "TVIGLE.RU",
+          "description": "Российский VOD-сервис с телешоу, мультфильмами и сериалами.",
+          "intDesc": "id8_desc_videos",
+          "url": "http://www.tvigle.ru",
+          "logo": "/images/tvigle-logo.png",
+          "preview": "/images/tvigle-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "bank",
+      "name": "Банки",
+      "description": "Онлайн-банкинг, кредиты, депозиты и финансовые услуги — от грузинских, международных и российских банков.",
+      "desc": "bank_description",
+      "logo": "/images/bank-logo.png",
+      "bkglogo": "/images/bank-logobkg.png",
+      "int": "home_bank",
+      "sites": [
+        {
+          "id": 1,
+          "title": "BOG.GE",
+          "description": "საქართველოს ბანკი — ყველა საბანკო მომსახურება ერთ ადგილზე.",
+          "intDesc": "id1_desc_bank",
+          "url": "https://www.bog.ge",
+          "logo": "/images/bog-logo.png",
+          "preview": "/images/bog-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "TBCBANK.GE",
+          "description": "ყველა საბანკო მომსახურება ერთად.",
+          "intDesc": "id2_desc_bank",
+          "url": "https://www.tbcbank.ge",
+          "logo": "/images/tbc-logo.png",
+          "preview": "/images/tbc-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "LIBERTYBANK.GE",
+          "description": "ყველაზე საბანკო მრავალფეროვანი მომსახურება.",
+          "intDesc": "id3_desc_bank",
+          "url": "https://www.libertybank.ge",
+          "logo": "/images/liberty-logo.png",
+          "preview": "/images/liberty-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "CARTUBANK.GE",
+          "description": "ერთ-ერთი ყველაზე წარმატებული ბანკი.",
+          "intDesc": "id4_desc_bank",
+          "url": "https://www.cartubank.ge",
+          "logo": "/images/cartu-logo.png",
+          "preview": "/images/cartu-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "SILKBANK.GE",
+          "description": "სილქ ბანკი | სესხები და ანაბრები.",
+          "intDesc": "id5_desc_bank",
+          "url": "https://www.silkbank.ge",
+          "logo": "/images/silk-logo.png",
+          "preview": "/images/silk-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "PROCREDITBANK.GE",
+          "description": "ერთ-ერთი წარმატებული ბანკი საქართველოში.",
+          "intDesc": "id6_desc_bank",
+          "url": "https://www.procreditbank.ge",
+          "logo": "/images/procredit-logo.png",
+          "preview": "/images/procredit-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "TERABANK.GE",
+          "description": "აიღე სესხი ან გახსენი ანაბარი მარტივად.",
+          "intDesc": "id7_desc_bank",
+          "url": "https://www.terabank.ge",
+          "logo": "/images/tera-logo.png",
+          "preview": "/images/tera-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "REBANK.GE",
+          "description": "ბარათი რომლითაც ყველგან გადაიხდით.",
+          "intDesc": "id8_desc_bank",
+          "url": "https://www.rebank.ge",
+          "logo": "/images/rebank-logo.png",
+          "preview": "/images/rebank-preview.png"
+        },
+        {
+          "id": 9,
+          "title": "CREDOBANK.GE",
+          "description": "აიღე სესხი ყველაზე მარტივად.",
+          "intDesc": "id9_desc_bank",
+          "url": "https://www.credobank.ge",
+          "logo": "/images/credo-logo.png",
+          "preview": "/images/credo-preview.png"
+        },
+        {
+          "id": 10,
+          "title": "BANKOFAMERICA.COM",
+          "description": "Один из крупнейших банков США: счета, кредиты, инвестиции.",
+          "intDesc": "id10_desc_bank",
+          "url": "https://www.bankofamerica.com",
+          "logo": "/images/bankofamerica-logo.png",
+          "preview": "/images/bankofamerica-preview.png"
+        },
+        {
+          "id": 11,
+          "title": "CHASE.COM",
+          "description": "JPMorgan Chase — крупнейший банк США.",
+          "intDesc": "id11_desc_bank",
+          "url": "https://www.chase.com",
+          "logo": "/images/chase-logo.png",
+          "preview": "/images/chase-preview.png"
+        },
+        {
+          "id": 12,
+          "title": "WELLSFARGO.COM",
+          "description": "Wells Fargo — многопрофильный американский банк.",
+          "intDesc": "id12_desc_bank",
+          "url": "https://www.wellsfargo.com",
+          "logo": "/images/wellsfargo-logo.png",
+          "preview": "/images/wellsfargo-preview.png"
+        },
+        {
+          "id": 13,
+          "title": "CITI.COM",
+          "description": "Citibank — глобальный американский банк.",
+          "intDesc": "id13_desc_bank",
+          "url": "https://www.citi.com",
+          "logo": "/images/citi-logo.png",
+          "preview": "/images/citi-preview.png"
+        },
+        {
+          "id": 14,
+          "title": "SBERBANK.RU",
+          "description": "Крупнейший банк России: онлайн-банкинг, вклады и кредиты.",
+          "intDesc": "id14_desc_bank",
+          "url": "https://www.sberbank.ru",
+          "logo": "/images/sber-logo.png",
+          "preview": "/images/sber-preview.png"
+        },
+        {
+          "id": 16,
+          "title": "ALFABANK.RU",
+          "description": "Крупнейший частный банк в России.",
+          "intDesc": "id16_desc_bank",
+          "url": "https://alfabank.ru",
+          "logo": "/images/alfa-logo.png",
+          "preview": "/images/alfa-preview.png"
+        },
+        {
+          "id": 17,
+          "title": "TINKOFF.RU",
+          "description": "Tinkoff — онлайн-банк без отделений.",
+          "intDesc": "id17_desc_bank",
+          "url": "https://www.tinkoff.ru",
+          "logo": "/images/tinkoff-logo.png",
+          "preview": "/images/tinkoff-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "loans",
+      "name": "Ссуды и кредиты",
+      "description": "Онлайн-займы, потребительские кредиты, микрофинансовые услуги — грузинские, международные и российские сервисы.",
+      "desc": "loans_description",
+      "logo": "/images/loans-logo.png",
+      "bkglogo": "/images/loans-logobkg.png",
+      "int": "home_loans",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Almal.ge",
+          "description": "ALMAL.GE — სწრაფი ონლაინ სესხები საქართველოში.",
+          "intDesc": "id1_desc_loans",
+          "url": "https://www.almal.ge",
+          "logo": "/images/almal-logo.png",
+          "preview": "/images/almal-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "TBC Credit",
+          "description": "TBCCREDIT.GE — ყველაზე სწრაფი ონლაინ სესხი.",
+          "intDesc": "id2_desc_loans",
+          "url": "https://www.tbccredit.ge",
+          "logo": "/images/tbc-logo.png",
+          "preview": "/images/tbc-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Crystal",
+          "description": "CRYSTAL.GE — სესხის მოთხოვნა კრისტალში.",
+          "intDesc": "id3_desc_loans",
+          "url": "https://www.crystal.ge",
+          "logo": "/images/crystal-logo.png",
+          "preview": "/images/crystal-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Rebank",
+          "description": "REBANK.GE — რე|ბანკის ონლაინ სესხი.",
+          "intDesc": "id4_desc_loans",
+          "url": "https://www.rebank.ge",
+          "logo": "/images/rebank-logo.png",
+          "preview": "/images/rebank-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "Valuto.ge",
+          "description": "VALUTO.GE — აიღე სესხი ონლაინ მარტივად.",
+          "intDesc": "id5_desc_loans",
+          "url": "https://www.valuto.ge",
+          "logo": "/images/valuto-logo.png",
+          "preview": "/images/valuto-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Bank of Georgia",
+          "description": "BANKOFGEORGIA.GE — სწრაფი ონლაინ სესხი საქართველოს ბანკში.",
+          "intDesc": "id6_desc_loans",
+          "url": "https://www.bankofgeorgia.ge",
+          "logo": "/images/bog-logo.png",
+          "preview": "/images/bog-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "Credo Bank",
+          "description": "CREDOBANK.GE — კრედო ბანკის სესხი ონლაინ.",
+          "intDesc": "id7_desc_loans",
+          "url": "https://www.credobank.ge",
+          "logo": "/images/credo-logo.png",
+          "preview": "/images/credo-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "Tera Bank",
+          "description": "TERABANK.GE — ტერა ბანკის ონლაინ სესხის აღება.",
+          "intDesc": "id8_desc_loans",
+          "url": "https://www.terabank.ge",
+          "logo": "/images/tera-logo.png",
+          "preview": "/images/tera-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "dating",
+      "name": "Знакомства",
+      "description": "Онлайн-знакомства в Грузии, России и по всему миру: общение, дружба, свидания и отношения.",
+      "desc": "dating_description",
+      "logo": "/images/dating-logo.png",
+      "bkglogo": "/images/dating-logobkg.png",
+      "int": "home_dating",
+      "sites": [
+        {
+          "id": 2,
+          "title": "Flirtic.ge",
+          "description": "FLIRTIC.GE — ქართველი და უცხოელი გოგოების გაცნობა.",
+          "intDesc": "id1_desc_dating",
+          "url": "https://www.flirtic.ge",
+          "logo": "/images/flirtic-logo.png",
+          "preview": "/images/flirtic-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Sev.ge",
+          "description": "SEV.GE — გაიცანი ადამიანები ონლაინ.",
+          "intDesc": "id2_desc_dating",
+          "url": "https://sev.ge/page/auth/",
+          "logo": "/images/sev-logo.png",
+          "preview": "/images/sev-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Gaicani.ge",
+          "description": "GACNOBA.GE — გაიცანი ადამიანები მარტივად ერთ საიტზე.",
+          "intDesc": "id3_desc_dating",
+          "url": "https://gaicani.ge/",
+          "logo": "/images/gaicani-logo.png",
+          "preview": "/images/gaicani-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "Friends.ge",
+          "description": "FRIENDS.GE — ქართველი გოგოების და ბიჭების გაცნობა.",
+          "intDesc": "id4_desc_dating",
+          "url": "https://www.friends.ge",
+          "logo": "/images/friends-logo.png",
+          "preview": "/images/friends-preview.png"
+        },
+        {
+          "id": 10,
+          "title": "Mamba.ru",
+          "description": "MAMBA.RU — крупнейший российский сайт знакомств.",
+          "intDesc": "id5_desc_dating",
+          "url": "https://www.mamba.ru",
+          "logo": "/images/mamba-logo.png",
+          "preview": "/images/mamba-preview.png"
+        },
+        {
+          "id": 11,
+          "title": "VK.com",
+          "description": "VK.COM — российская соцсеть, где можно заводить знакомства и общаться.",
+          "intDesc": "id6_desc_dating",
+          "url": "https://www.vk.com",
+          "logo": "/images/vk-logo.png",
+          "preview": "/images/vk-preview.png"
+        },
+        {
+          "id": 12,
+          "title": "Tinder.com",
+          "description": "TINDER.COM — самая известная платформа для знакомств во всем мире.",
+          "intDesc": "id7_desc_dating",
+          "url": "https://www.tinder.com",
+          "logo": "/images/tinder-logo.png",
+          "preview": "/images/tinder-preview.png"
+        },
+        {
+          "id": 13,
+          "title": "iHey.io",
+          "description": "iHEY.IO — გაიცანი ახალი ადამიანები მარტივად.",
+          "intDesc": "id8_desc_dating",
+          "url": "https://www.ihey.io",
+          "logo": "/images/ihey-logo.png",
+          "preview": "/images/ihey-preview.png"
+        },
+        {
+          "id": 14,
+          "title": "Bumble.com",
+          "description": "BUMBLE.COM — გაცნობის აპლიკაცია, სადაც ქალები აკეთებენ პირველ ნაბიჯს.",
+          "intDesc": "id9_desc_dating",
+          "url": "https://www.bumble.com",
+          "logo": "/images/bumble-logo.png",
+          "preview": "/images/bumble-preview.png"
+        },
+        {
+          "id": 15,
+          "title": "Facebook.com",
+          "description": "FACEBOOK.COM — საუკეთესო სოციალური ქსელი, სადაც ასევე იცნობენ ახალ ადამიანებს.",
+          "intDesc": "id10_desc_dating",
+          "url": "https://www.facebook.com",
+          "logo": "/images/fc-logo.png",
+          "preview": "/images/fc-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "clinics",
+      "name": "კლინიკები",
+      "description": "სამედიცინო ცენტრები და კლინიკები საქართველოში, ამერიკაში და რუსეთში.",
+      "desc": "clinics_description",
+      "logo": "/images/clinics-logo.png",
+      "bkglogo": "/images/clinics-logobkg.png",
+      "int": "home_clinics",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Vivamedi.ge",
+          "description": "VIVAMEDI.GE — სამედიცინო ცენტრი ვივამედი. მედიცინის ყველა დარგი და მიმართულება ერთ მრავალპროფილურ სამედიცინო ცენტრში.",
+          "intDesc": "id1_desc_clinics",
+          "url": "http://vivamedi.ge/",
+          "logo": "/images/vivamedi-logo.png",
+          "preview": "/images/vivamedi-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "Aladashvili.ge",
+          "description": "ALADASHVILI.GE — ალექსანდრე ალადაშვილის სახელობის კლინიკა, მრავალპროფილური სამედიცინო დაწესებულება, რომელიც ქალაქის ისტორიულ-კულტურული ძეგლების ნუსხაშია შეტანილი.",
+          "intDesc": "id2_desc_clinics",
+          "url": "https://aladashvili.ge",
+          "logo": "/images/aladashvili-logo.png",
+          "preview": "/images/aladashvili-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Chachava.ge",
+          "description": "CHACHAVA.GE — ჩაჩავას კლინიკა მულტიპროფილური სამედიცინო დაწესებულებაა, რომელიც თავის მრავალრიცხვოვან პაციენტებს ევროპული სტანდარტის შესაბამის, ყველა ტიპის სამედიცინო სერვისს სთავაზობს.",
+          "intDesc": "id3_desc_clinics",
+          "url": "https://chachava.ge",
+          "logo": "/images/chachava-logo.png",
+          "preview": "/images/chachava-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Toduaclinic.ge",
+          "description": "TODUACLINIC.GE — თოდუას კლინიკა. მრავალპროფილური სამედიცინო ცენტრი დაკომპლექტებულია  მაღალკვალიფიციური, პროფესიონალი ექიმებით, აღჭურვილია  ულტრათანამედროვე აპარატურით, ფლობს მძლავრ მატერიალურ-ტექნიკურ ბაზას  და გამორჩეულია მყუდრო, კომფორტული გარემოთი.",
+          "intDesc": "id4_desc_clinics",
+          "url": "https://toduaclinic.ge",
+          "logo": "/images/todua-logo.png",
+          "preview": "/images/todua-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "Hcore.ge",
+          "description": "HCORE.GE — კლინიკა ჰელსიკორი ინოვაციური მკურნალობისა და პროცედურების დანერგვის მიმართულებით ერთ-ერთი ლიდერია საქართველოსა და ამიერკავაკსიაში.",
+          "intDesc": "id5_desc_clinics",
+          "url": "https://hcore.ge",
+          "logo": "/images/hcore-logo.png",
+          "preview": "/images/hcore-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Medi.ge",
+          "description": "MEDI.GE — კლინიკა მედი 1999 წლიდან წარმატებით საქმიანობს საქართველოში და წარმოადგენს „მედი-ესთეტიკსის“ საერთაშორისო ქსელს.",
+          "intDesc": "id6_desc_clinics",
+          "url": "https://medi.ge",
+          "logo": "/images/medi-logo.png",
+          "preview": "/images/medi-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "Zhordaniaclinic.ge",
+          "description": "ZHORDANIACLINIC.GE — ჟორდანიას სამედიცინო ცენტრი საქართველოში ერთ-ერთი პირველი სპეციალიზებული გინეკოლოგიური კლინიკაა, რომელიც დღემდე არ კარგავს მოწინავე პოზიციას ამ მიმართულებით.",
+          "intDesc": "id7_desc_clinics",
+          "url": "https://zhordaniaclinic.ge",
+          "logo": "/images/zhordania-logo.png",
+          "preview": "/images/zhordania-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "Aversiclinic.ge",
+          "description": "AVERSICLINIC.GE — ავერსის კლინიკა. წამყვანი  მრავალპროფილური სამკურნალო–დიაგნოსტიკური  დაწესებულება კავკასიის რეგიონში, რომელმაც  ფუნქციონირება 2007 წლიდან  დაიწყო.",
+          "intDesc": "id8_desc_clinics",
+          "url": "https://aversiclinic.ge",
+          "logo": "/images/aversi-logo.png",
+          "preview": "/images/aversi-preview.png"
+        },
+        {
+          "id": 9,
+          "title": "Evexclinics.ge",
+          "description": "EVEXCLINICS.GE — ევექსის კლინიკები. ევექსი საქართველოს სამედიცინო სფეროში უმსხვილესი ჯგუფის GHG (Georgian Healthcare Group) შვილობილ კომპანიას წარმოადგენს.",
+          "intDesc": "id9_desc_clinics",
+          "url": "https://evexclinics.ge",
+          "logo": "/images/evex-logo.png",
+          "preview": "/images/evex-preview.png"
+        },
+        {
+          "id": 10,
+          "title": "Mayo Clinic",
+          "description": "MAYOCLINIC.ORG — одна из крупнейших и лучших клиник в США.",
+          "intDesc": "id10_desc_clinics",
+          "url": "https://www.mayoclinic.org",
+          "logo": "/images/mayo-logo.png",
+          "preview": "/images/mayo-preview.png"
+        },
+        {
+          "id": 11,
+          "title": "Cleveland Clinic",
+          "description": "CLEVELANDCLINIC.ORG — американский академический медицинский центр.",
+          "intDesc": "id11_desc_clinics",
+          "url": "https://my.clevelandclinic.org",
+          "logo": "/images/cleveland-logo.png",
+          "preview": "/images/cleveland-preview.png"
+        },
+        {
+          "id": 12,
+          "title": "Johns Hopkins Medicine",
+          "description": "HOPKINSMEDICINE.ORG — известная клиника и медицинский университет США.",
+          "intDesc": "id12_desc_clinics",
+          "url": "https://www.hopkinsmedicine.org",
+          "logo": "/images/hopkins-logo.png",
+          "preview": "/images/hopkins-preview.png"
+        },
+        {
+          "id": 13,
+          "title": "WebMD",
+          "description": "WEBMD.COM — медицинский информационный портал США.",
+          "intDesc": "id13_desc_clinics",
+          "url": "https://www.webmd.com",
+          "logo": "/images/webmd-logo.png",
+          "preview": "/images/webmd-preview.png"
+        },
+        {
+          "id": 14,
+          "title": "Европейский медицинский центр (ЕМС)",
+          "description": "EMC.RU — ведущая частная клиника в Москве.",
+          "intDesc": "id14_desc_clinics",
+          "url": "https://www.emcmos.ru",
+          "logo": "/images/emc-logo.png",
+          "preview": "/images/emc-preview.png"
+        },
+        {
+          "id": 15,
+          "title": "СМ-Клиника",
+          "description": "SM-CLINIC.RU — крупная сеть многопрофильных клиник в Москве и регионах.",
+          "intDesc": "id15_desc_clinics",
+          "url": "http://www.sm-clinic.ru",
+          "logo": "/images/smclinic-logo.png",
+          "preview": "/images/smclinic-preview.png"
+        },
+        {
+          "id": 16,
+          "title": "Мать и дитя",
+          "description": "MAMARU.RU — крупнейшая сеть клиник репродукции и пედიатрии.",
+          "intDesc": "id16_desc_clinics",
+          "url": "https://mamadeti.ru",
+          "logo": "/images/mamadeti-logo.png",
+          "preview": "/images/mamadeti-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "religion",
+      "name": "რელიგია",
+      "description": "საეკლესიო და რელიგიური ორგანიზაციები საქართველოში, ამერიკაში და რუსეთში.",
+      "desc": "religion_description",
+      "logo": "/images/religion-logo.png",
+      "bkglogo": "/images/religion-logobkg.png",
+      "int": "home_religion",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Patriarchate.ge",
+          "description": "PATRIARCHATE.GE — საქართველოს საპატრიარქოს ოფიციალური ვებსაიტი.",
+          "intDesc": "id1_desc_religion",
+          "url": "https://patriarchate.ge",
+          "logo": "/images/patriarchate-logo.png",
+          "preview": "/images/patriarchate-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "Christianity.com",
+          "description": "CHRISTIANITY.COM — христианский портал США о вере и духовности.",
+          "intDesc": "id2_desc_religion",
+          "url": "https://www.christianity.com",
+          "logo": "/images/christianity-logo.png",
+          "preview": "/images/christianity-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Islamicity.org",
+          "description": "ISLAMICITY.ORG — крупнейший исламский образовательный ресурс в США.",
+          "intDesc": "id3_desc_religion",
+          "url": "https://www.islamicity.org",
+          "logo": "/images/islamicity-logo.png",
+          "preview": "/images/islamicity-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Chabad.org",
+          "description": "CHABAD.ORG — ведущий иудейский образовательный портал США.",
+          "intDesc": "id4_desc_religion",
+          "url": "https://www.chabad.org",
+          "logo": "/images/chabad-logo.png",
+          "preview": "/images/chabad-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "Religion News Service",
+          "description": "RELIGIONNEWS.COM — независимое американское агентство о религиях мира.",
+          "intDesc": "id5_desc_religion",
+          "url": "https://religionnews.com",
+          "logo": "/images/religionnews-logo.png",
+          "preview": "/images/religionnews-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Patriarchia.ru",
+          "description": "PATRIARCHIA.RU — официальный сайт Русской православной церкви.",
+          "intDesc": "id6_desc_religion",
+          "url": "https://www.patriarchia.ru",
+          "logo": "/images/patriarchia-logo.png",
+          "preview": "/images/patriarchia-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "embassies",
+      "name": "საელჩოები",
+      "description": "Сайты посольств в Грузии, США и России.",
+      "desc": "embassies_description",
+      "logo": "/images/embassies-logo.png",
+      "bkglogo": "/images/embassies-logobkg.png",
+      "int": "home_embassies",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Ambafrance.org",
+          "description": "AMBAFRANCE.ORG — საფრანგეთის საელჩო საქართველოში.",
+          "intDesc": "id1_desc_embassies",
+          "country": "Georgia",
+          "url": "https://www.ambafrance.org",
+          "logo": "/images/ambafrance-logo.png",
+          "preview": "/images/ambafrance-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "Ambtbilisi.esteri.it",
+          "description": "ESTERI.IT — იტალიის საელჩო საქართველოში.",
+          "intDesc": "id2_desc_embassies",
+          "country": "Georgia",
+          "url": "https://ambtbilisi.esteri.it",
+          "logo": "/images/esteri-logo.png",
+          "preview": "/images/esteri-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Usembassy.gov",
+          "description": "USEMBASSY.GOV — ამერიკის საელჩო საქართველოში.",
+          "intDesc": "id3_desc_embassies",
+          "country": "Georgia",
+          "url": "https://www.usembassy.gov",
+          "logo": "/images/usembassy-ge-logo.png",
+          "preview": "/images/usembassy-ge-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "France-usa.org",
+          "description": "Французское посольство в США.",
+          "intDesc": "id4_desc_embassies",
+          "country": "USA",
+          "url": "https://france-usa.org",
+          "logo": "/images/france-usa-logo.png",
+          "preview": "/images/france-usa-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "Italyemb.org",
+          "description": "Итальянское посольство в США.",
+          "intDesc": "id5_desc_embassies",
+          "country": "USA",
+          "url": "https://italyemb.org",
+          "logo": "/images/italyemb-logo.png",
+          "preview": "/images/italyemb-preview.png"
+        },
+            {
+          "id": 6,
+          "title": "Usembassy.ru",
+          "description": "Американское посольство в России.",
+          "intDesc": "id6_desc_embassies",
+          "country": "Russia",
+          "url": "https://ru.usembassy.gov",
+          "logo": "/images/usembassy-ru-logo.png",
+          "preview": "/images/usembassy-ru-preview.png"
+        }
+      ]
+    },    
+    {
+      "slug": "photoshop",
+      "name": "ფოტოშოპი",
+      "description": "Онлайн и оффлайн инструменты для редактирования изображений и графики.",
+      "desc": "photoshop_description",
+      "logo": "/images/photoshop-logo.png",
+      "bkglogo": "/images/photoshop-logobkg.png",
+      "int": "home_photoshop",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Leonardo.Ai",
+          "description": "მოწინავე ხელოვნური ინტელექტი სურათების გენერაციისთვის.",
+          "intDesc": "id1_desc_photoshop",
+          "url": "https://www.leonardo.ai",
+          "logo": "/images/leonardo-logo.png",
+          "preview": "/images/leonardo-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "Adobe Express",
+          "description": "ონლაინ ინსტრუმენტი გრაფიკული დიზაინის, ფოტორედაქტირებისა და ვიდეომონტაჟისთვის.",
+          "intDesc": "id2_desc_photoshop",
+          "url": "https://www.adobe.com/express",
+          "logo": "/images/adobe-logo.png",
+          "preview": "/images/adobe-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Ipiccy.com",
+          "description": "ფოტოების დამუშავება ონლაინ.",
+          "intDesc": "id3_desc_photoshop",
+          "url": "https://ipiccy.com/",
+          "logo": "/images/ipiccy-logo.png",
+          "preview": "/images/ipiccy-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Canva.com",
+          "description": "სურათების რედაქტირება მარტივი ონლაინ.",
+          "intDesc": "id4_desc_photoshop",
+          "url": "https://www.canva.com",
+          "logo": "/images/canva-logo.png",
+          "preview": "/images/canva-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "Photopea.com",
+          "description": "ძალიან მარტივი და მოსახერხებელი ონლაინ ფოტოშოპი.",
+          "intDesc": "id5_desc_photoshop",
+          "url": "https://www.photopea.com",
+          "logo": "/images/photopea-logo.png",
+          "preview": "/images/photopea-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Edit.photo",
+          "description": "ფოტოების რედაქტირება და ეფექტების დადება.",
+          "intDesc": "id6_desc_photoshop",
+          "url": "https://www.edit.photo",
+          "logo": "/images/editphoto-logo.png",
+          "preview": "/images/editphoto-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "Pixlr.com",
+          "description": "ფოტოებზე ეფექტის დადება.",
+          "intDesc": "id7_desc_photoshop",
+          "url": "https://www.pixlr.com",
+          "logo": "/images/pixlr-logo.png",
+          "preview": "/images/pixlr-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "Fotor.com",
+          "description": "ონლაინ ფოტოშოპი უფასოდ.",
+          "intDesc": "id8_desc_photoshop",
+          "url": "https://www.fotor.com",
+          "logo": "/images/fotor-logo.png",
+          "preview": "/images/fotor-preview.png"
+        },
+        {
+          "id": 9,
+          "title": "Picmonkey.com",
+          "description": "სურათების რედატირება ონლაინ.",
+          "intDesc": "id9_desc_photoshop",
+          "url": "https://www.picmonkey.com",
+          "logo": "/images/picmonkey-logo.png",
+          "preview": "/images/picmonkey-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "animals",
+      "name": "ცხოველები",
+      "description": "ონლაინ ზოომაღაზიები, ვეტერინარული სერვისები და ცხოველებზე ინფორმაცია საქართველოში, აშშ-ში და რუსეთში.",
+      "desc": "animals_description",
+      "logo": "/images/animals-logo.png",
+      "bkglogo": "/images/animals-logobkg.png",
+      "int": "home_animals",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Woofy.ge",
+          "description": "WOOFY.GE — გრუმინგ სალონი საქართველოში.",
+          "intDesc": "id1_desc_animals",
+          "url": "https://woofy.ge",
+          "logo": "/images/woofy-logo.png",
+          "preview": "/images/woofy-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "Petfood.ge",
+          "description": "PETFOOD.GE — ყველაფერი ძაღლისთვის და კატისთვის.",
+          "intDesc": "id2_desc_animals",
+          "url": "https://www.petfood.ge",
+          "logo": "/images/petfood-logo.png",
+          "preview": "/images/petfood-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Zoomart.ge",
+          "description": "ZOOMART.GE — ყველაფერი ცხოველებისთვის.",
+          "intDesc": "id3_desc_animals",
+          "url": "https://www.zoomart.ge",
+          "logo": "/images/zoomart-logo.png",
+          "preview": "/images/zoomart-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Zoocity.ge",
+          "description": "ZOOCITY.GE — ცხოველების კვება და ვეტერინალური მომსახურება.",
+          "intDesc": "id4_desc_animals",
+          "url": "https://www.zoocity.ge",
+          "logo": "/images/zoocity-logo.png",
+          "preview": "/images/zoocity-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "Zooplus.ge",
+          "description": "ZOOPLUS.GE — ყველაფერი ცხოველების და მათი მოვლის შესახებ.",
+          "intDesc": "id5_desc_animals",
+          "url": "https://zooplus.ge",
+          "logo": "/images/zooplus-logo.png",
+          "preview": "/images/zooplus-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Petco.com",
+          "description": "PETCO.COM — один из крупнейших американских ритейлеров товаров для животных.",
+          "intDesc": "id6_desc_animals",
+          "url": "https://www.petco.com",
+          "logo": "/images/petco-logo.png",
+          "preview": "/images/petco-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "Chewy.com",
+          "description": "CHEWY.COM — крупнейший американский онлайн-магазин товаров для собак и кошек.",
+          "intDesc": "id7_desc_animals",
+          "url": "https://www.chewy.com",
+          "logo": "/images/chewy-logo.png",
+          "preview": "/images/chewy-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "ASPCA.org",
+          "description": "ASPCA.ORG — Американское общество по предотвращению жестокого обращения с животными.",
+          "intDesc": "id8_desc_animals",
+          "url": "https://www.aspca.org",
+          "logo": "/images/aspca-logo.png",
+          "preview": "/images/aspca-preview.png"
+        },
+        {
+          "id": 9,
+          "title": "Zoomag.ru",
+          "description": "ZOOMAG.RU — российский интернет-магазин товаров для животных.",
+          "intDesc": "id9_desc_animals",
+          "url": "https://zoomag.ru/",
+          "logo": "/images/zoomag-logo.png",
+          "preview": "/images/zoomag-preview.png"
+        },
+        {
+          "id": 10,
+          "title": "4lapy.ru",
+          "description": "4LAPY.RU — популярная сеть зоомагазинов в России.",
+          "intDesc": "id10_desc_animals",
+          "url": "https://www.4lapy.ru",
+          "logo": "/images/4lapy-logo.png",
+          "preview": "/images/4lapy-preview.png"
+        },
+        {
+          "id": 11,
+          "title": "Zonazoo.ru",
+          "description": "ZONAZOO.RU — российский портал о животных, уходе и ветеринарии.",
+          "intDesc": "id11_desc_animals",
+          "url": "https://www.zonazoo.ru",
+          "logo": "/images/zonazoo-logo.png",
+          "preview": "/images/zonazoo-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "delivery",
+      "name": "გამოძახების სერვისი",
+      "description": "საჭმლის, ტაქსის და სხვადასხვა გამოძახების სერვისები საქართველოში, აშშ-ში და რუსეთში.",
+      "desc": "delivery_description",
+      "logo": "/images/delivery-logo.png",
+      "bkglogo": "/images/delivery-logobkg.png",
+      "int": "home_delivery",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Glovoapp.com",
+          "description": "Glovo — საჭმლის მიტანის სერვისი საქართველოში.",
+          "intDesc": "id1_desc_delivery",
+          "url": "https://glovoapp.com",
+          "logo": "/images/glovo-logo.png",
+          "preview": "/images/glovo-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "Wolt.com",
+          "description": "Wolt — საჭმლის გამოძახების სერვისი.",
+          "intDesc": "id2_desc_delivery",
+          "url": "https://wolt.com",
+          "logo": "/images/wolt-logo.png",
+          "preview": "/images/wolt-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Bolt.eu",
+          "description": "Bolt — ტაქსის გამოძახების სერვისი.",
+          "intDesc": "id3_desc_delivery",
+          "url": "https://bolt.eu",
+          "logo": "/images/bolt-logo.png",
+          "preview": "/images/bolt-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Taximaxim.ge",
+          "description": "Taximaxim.ge — ტაქსის გამოძახების იაფი სერვისი საქართველოში.",
+          "intDesc": "id4_desc_delivery",
+          "url": "https://taximaxim.ge",
+          "logo": "/images/taximaxim-logo.png",
+          "preview": "/images/taximaxim-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "Uber.com",
+          "description": "Uber.com — крупнейший американский сервис такси и доставки.",
+          "intDesc": "id5_desc_delivery",
+          "url": "https://www.uber.com",
+          "logo": "/images/uber-logo.png",
+          "preview": "/images/uber-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Lyft.com",
+          "description": "Lyft.com — популярный американский сервис такси.",
+          "intDesc": "id6_desc_delivery",
+          "url": "https://www.lyft.com",
+          "logo": "/images/lyft-logo.png",
+          "preview": "/images/lyft-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "DoorDash.com",
+          "description": "DoorDash.com — крупнейший американский сервис доставки еды.",
+          "intDesc": "id7_desc_delivery",
+          "url": "https://www.doordash.com",
+          "logo": "/images/doordash-logo.png",
+          "preview": "/images/doordash-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "Postmates.com",
+          "description": "Postmates.com — американский сервис доставки еды и товаров.",
+          "intDesc": "id8_desc_delivery",
+          "url": "https://www.postmates.com",
+          "logo": "/images/postmates-logo.png",
+          "preview": "/images/postmates-preview.png"
+        },
+        {
+          "id": 9,
+          "title": "Eda.yandex.ru",
+          "description": "eda.yandex.ru — российский сервис доставки еды.",
+          "intDesc": "id9_desc_delivery",
+          "url": "https://eda.yandex.ru",
+          "logo": "/images/yandexeda-logo.png",
+          "preview": "/images/yandexeda-preview.png"
+        },
+        {
+          "id": 10,
+          "title": "Delivery-club.ru",
+          "description": "Delivery-club.ru — крупнейший российский сервис доставки еды.",
+          "intDesc": "id10_desc_delivery",
+          "url": "https://www.delivery-club.ru",
+          "logo": "/images/deliveryclub-logo.png",
+          "preview": "/images/deliveryclub-preview.png"
+        },
+        {
+          "id": 11,
+          "title": "Taxi.yandex.ru",
+          "description": "Taxi.yandex.ru — крупнейший российский сервис такси.",
+          "intDesc": "id11_desc_delivery",
+          "url": "https://taxi.yandex.ru",
+          "logo": "/images/yandextaxi-logo.png",
+          "preview": "/images/yandextaxi-preview.png"
+        },
+        {
+          "id": 12,
+          "title": "City-mobil.ru",
+          "description": "City-mobil.ru — российский сервис заказа такси.",
+          "intDesc": "id12_desc_delivery",
+          "url": "https://city-mobil.ru",
+          "logo": "/images/citymobil-logo.png",
+          "preview": "/images/citymobil-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "dictionary",
+      "name": "სლოვარი",
+      "description": "ონლაინ ლექსიკონები და თარგმანების სერვისები საქართველოში, აშშ-ში და რუსეთში.",
+      "desc": "dictionary_description",
+      "logo": "/images/dictionary-logo.png",
+      "bkglogo": "/images/dictionary-logobkg.png",
+      "int": "home_dictionary",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Translate.ge",
+          "description": "Translate.ge — ქართული ონლაინ ლექსიკონი და თარგმანის სერვისი.",
+          "intDesc": "id1_desc_dictionary",
+          "url": "https://translate.ge",
+          "logo": "/images/translatege-logo.png",
+          "preview": "/images/translatege-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "Merriam-Webster",
+          "description": "Merriam-Webster.com — ერთ-ერთი ყველაზე ცნობილი ამერიკული ლექსიკონი.",
+          "intDesc": "id2_desc_dictionary",
+          "url": "https://www.merriam-webster.com",
+          "logo": "/images/merriamwebster-logo.png",
+          "preview": "/images/merriamwebster-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Dictionary.com",
+          "description": "Dictionary.com — პოპულარული ამერიკული ონლაინ ლექსიკონი და თარგმანის სერვისი.",
+          "intDesc": "id3_desc_dictionary",
+          "url": "https://www.dictionary.com",
+          "logo": "/images/dictionarycom-logo.png",
+          "preview": "/images/dictionarycom-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Dictionary.cambridge.org",
+          "description": "Cambridge.org/dictionary — კემბრიჯის უნივერსიტეტის ინგლისური ლექსიკონი.",
+          "intDesc": "id4_desc_dictionary",
+          "url": "https://dictionary.cambridge.org",
+          "logo": "/images/cambridge-logo.png",
+          "preview": "/images/cambridge-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "Oxfordlearnersdictionaries.com",
+          "description": "Oxfordlearnersdictionaries.com — ოქსფორდის უნივერსიტეტის ინგლისური ლექსიკონი.",
+          "intDesc": "id5_desc_dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com",
+          "logo": "/images/oxford-logo.png",
+          "preview": "/images/oxford-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Multitran.com",
+          "description": "Multitran.com — один из самых популярных русскоязычных онлайн-словарей.",
+          "intDesc": "id6_desc_dictionary",
+          "url": "https://www.multitran.com",
+          "logo": "/images/multitran-logo.png",
+          "preview": "/images/multitran-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "Gramota.ru",
+          "description": "Gramota.ru — словари русского языка и справочная служба.",
+          "intDesc": "id7_desc_dictionary",
+          "url": "https://www.gramota.ru",
+          "logo": "/images/gramota-logo.png",
+          "preview": "/images/gramota-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "Dic.academic.ru",
+          "description": "Academic.ru — онлайн-энциклопедии и словари на русском языке.",
+          "intDesc": "id8_desc_dictionary",
+          "url": "https://dic.academic.ru",
+          "logo": "/images/academic-logo.png",
+          "preview": "/images/academic-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "gov",
+      "name": "სახელმწიფო სამსახური",
+      "description": "სახელმწიფო უწყებები და ოფიციალური სააგენტოები საქართველოში, აშშ-ში და რუსეთში.",
+      "desc": "gov_description",
+      "logo": "/images/gov-logo.png",
+      "bkglogo": "/images/gov-logobkg.png",
+      "int": "home_gov",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Eqe.ge",
+          "description": "EQE.GE — განათლების ხარისხის განვითარების ეროვნული ცენტრი.",
+          "intDesc": "id1_desc_gov",
+          "url": "https://eqe.ge",
+          "logo": "/images/eqe-logo.png",
+          "preview": "/images/eqe-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "Parliament.ge",
+          "description": "PARLIAMENT.GE — საქართველოს პარლამენტის ოფიციალური ვებსაიტი.",
+          "intDesc": "id2_desc_gov",
+          "url": "https://parliament.ge",
+          "logo": "/images/parliament-logo.png",
+          "preview": "/images/parliament-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "RS.ge",
+          "description": "RS.GE — საქართველოს შემოსავლების სამსახური.",
+          "intDesc": "id3_desc_gov",
+          "url": "https://rs.ge",
+          "logo": "/images/rs-logo.png",
+          "preview": "/images/rs-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Notary.ge",
+          "description": "NOTARY.GE — საქართველოს ნოტარიუსთა პალატა.",
+          "intDesc": "id4_desc_gov",
+          "url": "https://notary.ge",
+          "logo": "/images/notary-logo.png",
+          "preview": "/images/notary-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "Napr.gov.ge",
+          "description": "NAPR.GOV.GE — საჯარო რეესტრის ეროვნული სააგენტო.",
+          "intDesc": "id5_desc_gov",
+          "url": "https://napr.gov.ge",
+          "logo": "/images/napr-logo.png",
+          "preview": "/images/napr-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Usa.gov",
+          "description": "USA.GOV — ოფიციალური პორტალი ამერიკის შეერთებული შტატების ფედერალური მთავრობის.",
+          "intDesc": "id6_desc_gov",
+          "url": "https://www.usa.gov",
+          "logo": "/images/usagov-logo.png",
+          "preview": "/images/usagov-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "IRS.gov",
+          "description": "IRS.GOV — აშშ-ის შიდა შემოსავლების სამსახური (Internal Revenue Service).",
+          "intDesc": "id7_desc_gov",
+          "url": "https://www.irs.gov",
+          "logo": "/images/irs-logo.png",
+          "preview": "/images/irs-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "Congress.gov",
+          "description": "CONGRESS.GOV — აშშ კონგრესის ოფიციალური ვებსაიტი.",
+          "intDesc": "id8_desc_gov",
+          "url": "https://www.congress.gov",
+          "logo": "/images/congress-logo.png",
+          "preview": "/images/congress-preview.png"
+        },
+        {
+          "id": 9,
+          "title": "Gosuslugi.ru",
+          "description": "GOSUSLUGI.RU — единый портал государственных услуг России.",
+          "intDesc": "id9_desc_gov",
+          "url": "https://www.gosuslugi.ru",
+          "logo": "/images/gosuslugi-logo.png",
+          "preview": "/images/gosuslugi-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "tourism",
+      "name": "ტურისტული კომპანიები",
+      "description": "ტურისტული სააგენტოები და მოგზაურობის სერვისები საქართველოში, აშშ-ში და რუსეთში.",
+      "desc": "tourism_description",
+      "logo": "/images/tourism-logo.png",
+      "bkglogo": "/images/tourism-logobkg.png",
+      "int": "home_tourism",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Travelfy.ge",
+          "description": "TRAVELFY.GE — თრეველფაი ტურისტული კომპანია საქართველოში.",
+          "intDesc": "id1_desc_tourism",
+          "url": "https://travelfy.ge",
+          "logo": "/images/travelfy-logo.png",
+          "preview": "/images/travelfy-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "Goodtravel.ge",
+          "description": "GOODTRAVEL.GE — იმოგზაურე კომფორტულად საქართველოში და მის ფარგლებს გარეთ.",
+          "intDesc": "id2_desc_tourism",
+          "url": "https://goodtravel.ge",
+          "logo": "/images/goodtravel-logo.png",
+          "preview": "/images/goodtravel-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Voyager365.ge",
+          "description": "VOYAGER365.GE — ტურისტული კომპანია Voyager 365 საქართველოში.",
+          "intDesc": "id3_desc_tourism",
+          "url": "https://voyager365.ge",
+          "logo": "/images/voyager365-logo.png",
+          "preview": "/images/voyager365-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Turebi.ge",
+          "description": "TUREBI.GE — ყველა ტური საქართველოში და მსოფლიოს ნებისმიერ ადგილზე ერთ საიტზე.",
+          "intDesc": "id4_desc_tourism",
+          "url": "https://www.turebi.ge",
+          "logo": "/images/turebi-logo.png",
+          "preview": "/images/turebi-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "Discovergeorgia.ge",
+          "description": "DISCOVERGEORGIA.GE — დაჯავშნე ტურები საქართველოში და აღმოაჩინე საქართველო.",
+          "intDesc": "id5_desc_tourism",
+          "url": "https://discovergeorgia.ge",
+          "logo": "/images/discovergeorgia-logo.png",
+          "preview": "/images/discovergeorgia-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Oktravel.ge",
+          "description": "OKTRAVEL.GE — მოგზაურობა მსოფლიოს გარშემო.",
+          "intDesc": "id6_desc_tourism",
+          "url": "https://oktravel.ge",
+          "logo": "/images/oktravel-logo.png",
+          "preview": "/images/oktravel-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "Expedia",
+          "description": "EXPEDIA.COM — ერთ-ერთი უმსხვილესი ამერიკული ტურისტული კომპანია, სასტუმროებისა და ფრენების დაჯავშნა.",
+          "intDesc": "id7_desc_tourism",
+          "url": "https://www.expedia.com",
+          "logo": "/images/expedia-logo.png",
+          "preview": "/images/expedia-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "Booking.com",
+          "description": "BOOKING.COM — საერთაშორისო პლატფორმა სასტუმროებისა და ტურების დაჯავშნისთვის.",
+          "intDesc": "id8_desc_tourism",
+          "url": "https://www.booking.com",
+          "logo": "/images/booking-logo.png",
+          "preview": "/images/booking-preview.png"
+        },
+        {
+          "id": 9,
+          "title": "Tripadvisor",
+          "description": "TRIPADVISOR.COM — ამერიკული პლატფორმა მოგზაურობის მიმოხილვებისა და ტურისტული რჩევებისთვის.",
+          "intDesc": "id9_desc_tourism",
+          "url": "https://www.tripadvisor.com",
+          "logo": "/images/tripadvisor-logo.png",
+          "preview": "/images/tripadvisor-preview.png"
+        },
+        {
+          "id": 10,
+          "title": "Tutu.ru",
+          "description": "TUTU.RU — российский туристический портал для бронирования билетов и туров.",
+          "intDesc": "id10_desc_tourism",
+          "url": "https://www.tutu.ru",
+          "logo": "/images/tutu-logo.png",
+          "preview": "/images/tutu-preview.png"
+        },
+        {
+          "id": 11,
+          "title": "Level.travel",
+          "description": "LEVEL.TRAVEL — российская система онлайн-бронирования туров.",
+          "intDesc": "id11_desc_tourism",
+          "url": "https://www.level.travel",
+          "logo": "/images/leveltravel-logo.png",
+          "preview": "/images/leveltravel-preview.png"
+        },
+        {
+          "id": 12,
+          "title": "Travelata.ru",
+          "description": "TRAVELATA.RU — поиск и бронирование горящих туров в России.",
+          "intDesc": "id12_desc_tourism",
+          "url": "https://www.travelata.ru",
+          "logo": "/images/travelata-logo.png",
+          "preview": "/images/travelata-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "crypto",
+      "name": "კრიპტოვალუტა",
+      "description": "კრიპტოვალუტის ბირჟები და სერვისები საქართველოში, აშშ-ში და რუსეთში.",
+      "desc": "slug_description",
+      "logo": "/images/crypto-logo.png",
+      "bkglogo": "/images/crypto-logobkg.png",
+      "int": "home_crypto",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Bitnet.ge",
+          "description": "BITNET.GE — ქართული კრიპტოვალუტის ბირჟა.",
+          "intDesc": "id1_desc_crypto",
+          "url": "https://bitnet.ge",
+          "logo": "/images/bitnet-logo.png",
+          "preview": "/images/bitnet-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "Cryptal.com",
+          "description": "CRYPTAL.COM — შეიძინე კრიპტოვალუტა სწრაფად და უსაფრთხოდ საქართველოში.",
+          "intDesc": "id2_desc_crypto",
+          "url": "https://cryptal.com",
+          "logo": "/images/cryptal-logo.png",
+          "preview": "/images/cryptal-preview.png"
+        },
+        
+        {
+          "id": 3,
+          "title": "Whitebit.ge",
+          "description": "WHITEBIT.GE — ყველაზე დიდი კრიპტოვალუტების ბირჟა ქართულად.",
+          "intDesc": "id3_desc_crypto",
+          "url": "https://whitebit.ge",
+          "logo": "/images/whitebit-logo.png",
+          "preview": "/images/whitebit-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Coinmarketcap.com",
+          "description": "COINMARKETCAP.COM — ერთ-ერთი უმსხვილესი ამერიკული პლატფორმა კრიპტოვალუტების ფასებისა და ინფორმაციისთვის.",
+          "intDesc": "id4_desc_crypto",
+          "url": "https://coinmarketcap.com",
+          "logo": "/images/coinmarketcap-logo.png",
+          "preview": "/images/coinmarketcap-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "Binance.com",
+          "description": "BINANCE.COM — საერთაშორისო კრიპტოვალუტის ბირჟა და სავაჭრო პლატფორმა.",
+          "intDesc": "id5_desc_crypto",
+          "url": "https://www.binance.com",
+          "logo": "/images/binance-logo.png",
+          "preview": "/images/binance-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Gate.io",
+          "description": "GATE.IO — საერთაშორისო კრიპტოვალუტის ბირჟა ნებისმიერი კოინის ყიდვისთვის.",
+          "intDesc": "id6_desc_crypto",
+          "url": "https://www.gate.io",
+          "logo": "/images/gateio-logo.png",
+          "preview": "/images/gateio-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "Poloniex.com",
+          "description": "POLONIEX.COM — ამერიკული კრიპტო ბირჟა მარტივი სავაჭრო გამოცდილებით.",
+          "intDesc": "id7_desc_crypto",
+          "url": "https://poloniex.com",
+          "logo": "/images/poloniex-logo.png",
+          "preview": "/images/poloniex-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "BestChange.ru",
+          "description": "BESTCHANGE.RU — мониторинг обменников криптовалюты и электронных денег в России.",
+          "intDesc": "id8_desc_crypto",
+          "url": "https://www.bestchange.ru",
+          "logo": "/images/bestchange-logo.png",
+          "preview": "/images/bestchange-preview.png"
+        },
+         {
+          "id": 9,
+          "title": "Matbea.com",
+          "description": "MATBEA.COM — российская криптобиржа для покупки и продажи биткоина.",
+          "intDesc": "id9_desc_crypto",
+          "url": "https://matbea.com",
+          "logo": "/images/matbea-logo.png",
+          "preview": "/images/matbea-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "casino",
+      "name": "კაზინოები",
+      "description": "ონლაინ კაზინოები და ტოტალიზატორები საქართველოში, ამერიკაში და რუსეთში.",
+      "desc": "casino_description",
+      "logo": "/images/casino-logo.png",
+      "bkglogo": "/images/casino-logobkg.png",
+      "int": "home_casino",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Asvla.com",
+          "description": "ASVLA.COM - სლოტების დიდი არჩევანი.",
+          "intDesc": "id1_desc_casino",
+          "url": "https://asvla.com",
+          "logo": "/images/asvla-logo.png",
+          "preview": "/images/asvla-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "Vbet.com",
+          "description": "VBET.COM - აღმოაჩინე გართობის ახალი სივრცე.",
+          "intDesc": "id2_desc_casino",
+          "url": "https://vbet.com",
+          "logo": "/images/vbet-logo.png",
+          "preview": "/images/vbet-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Megapari.com",
+          "description": "MEGAPARI.COM - ყველა აზარტული თამაში ერთად.",
+          "intDesc": "id3_desc_casino",
+          "url": "https://megapari.com",
+          "logo": "/images/megapari-logo.png",
+          "preview": "/images/megapari-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Betwinner.com",
+          "description": "BETWINNER.COM - სლოტების მრავალფეროვანი არჩევანი.",
+          "intDesc": "id4_desc_casino",
+          "url": "https://betwinner.com",
+          "logo": "/images/betwinner-logo.png",
+          "preview": "/images/betwinner-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "Paripesa.com",
+          "description": "PARIPESA.COM - თანამედროვე კაზინო, მარტივი ინტერფეისით.",
+          "intDesc": "id5_desc_casino",
+          "url": "https://paripesa.com",
+          "logo": "/images/paripesa-logo.png",
+          "preview": "/images/paripesa-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Melbet.com",
+          "description": "MELBET.COM - ონლაინ სპორტული ფსონები და კაზინო.",
+          "intDesc": "id6_desc_casino",
+          "url": "https://melbet.com",
+          "logo": "/images/melbet-logo.png",
+          "preview": "/images/melbet-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "22Bet.com",
+          "description": "22BET.COM - ითამაშე ყველაფერი ქართულად.",
+          "intDesc": "id7_desc_casino",
+          "url": "https://22bet.com",
+          "logo": "/images/22bet-logo.png",
+          "preview": "/images/22bet-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "Crocobet.com",
+          "description": "CROCOBET.COM - აზარტული თამაშების საუკეთესო საიტი.",
+          "intDesc": "id8_desc_casino",
+          "url": "https://crocobet.com",
+          "logo": "/images/crocobet-logo.png",
+          "preview": "/images/crocobet-preview.png"
+        },
+        {
+          "id": 9,
+          "title": "Crystalbet.com",
+          "description": "CRYSTALBET.COM - ონლაინ ტოტალიზატორი და კაზინო.",
+          "intDesc": "id9_desc_casino",
+          "url": "https://crystalbet.com",
+          "logo": "/images/crystalbet-logo.png",
+          "preview": "/images/crystalbet-preview.png"
+        },
+        {
+          "id": 10,
+          "title": "Adjarabet.com",
+          "description": "ADJARABET.COM - ონლაინ ტოტალიზატორი და კაზინო.",
+          "intDesc": "id10_desc_casino",
+          "url": "https://adjarabet.com",
+          "logo": "/images/adjarabet-logo.png",
+          "preview": "/images/adjarabet-preview.png"
+        },
+        {
+          "id": 11,
+          "title": "Lider-Bet.com",
+          "description": "LIDER-BET.COM - სპორტი და კაზინო.",
+          "intDesc": "id11_desc_casino",
+          "url": "https://lider-bet.com",
+          "logo": "/images/liderbet-logo.png",
+          "preview": "/images/liderbet-preview.png"
+        },
+        {
+          "id": 12,
+          "title": "Betlive.com",
+          "description": "BETLIVE.COM - ქართული ონლაინ ტოტალიზატორი.",
+          "intDesc": "id12_desc_casino",
+          "url": "https://betlive.com",
+          "logo": "/images/betlive-logo.png",
+          "preview": "/images/betlive-preview.png"
+        },
+        {
+          "id": 13,
+          "title": "Europebet.com",
+          "description": "EUROPEBET.COM - საუკეთესო მობილური კაზინო და პოკერი.",
+          "intDesc": "id13_desc_casino",
+          "url": "https://europebet.com",
+          "logo": "/images/europebet-logo.png",
+          "preview": "/images/europebet-preview.png"
+        },
+        {
+          "id": 14,
+          "title": "Ambassadoribet.com",
+          "description": "AMBASSADORIBET.COM - ახალი ქართული ონლაინ კაზინო.",
+          "intDesc": "id14_desc_casino",
+          "url": "https://ambassadoribet.com",
+          "logo": "/images/ambassadoribet-logo.png",
+          "preview": "/images/ambassadoribet-preview.png"
+        },
+        {
+          "id": 15,
+          "title": "JVSpin.com",
+          "description": "JVSPIN.COM - ონლაინ კაზინო და სპორტზე ფსონების პლატფორმა.",
+          "intDesc": "id15_desc_casino",
+          "url": "https://jvspin.com",
+          "logo": "/images/jvspin-logo.png",
+          "preview": "/images/jvspin-preview.png"
+        },
+        {
+          "id": 16,
+          "title": "Gamdom.com",
+          "description": "GAMDOM.COM - ონლაინ აზარტული თამაშების პლატფორმა.",
+          "intDesc": "id16_desc_casino",
+          "url": "https://gamdom.com",
+          "logo": "/images/gamdom-logo.png",
+          "preview": "/images/gamdom-preview.png"
+        },
+        {
+          "id": 17,
+          "title": "Linebet.com",
+          "description": "LINEBET.COM - ტოტალიზატორი და კაზინო ქართულად.",
+          "intDesc": "id17_desc_casino",
+          "url": "https://linebet.com",
+          "logo": "/images/linebet-logo.png",
+          "preview": "/images/linebet-preview.png"
+        },
+        {
+          "id": 18,
+          "title": "Stake.com",
+          "description": "STAKE.COM - ყველაზე ცნობილი ტოტალიზატორი და კაზინო კრიპტოვალუტით.",
+          "intDesc": "id18_desc_casino",
+          "url": "https://stake.com",
+          "logo": "/images/stake-logo.png",
+          "preview": "/images/stake-preview.png"
+        }        
+      ]
+    },
+    {
+      "slug": "horoscope",
+      "name": "ჰოროსკოპი",
+      "description": "ჰოროსკოპის საიტები და ასტროლოგიური სერვისები საქართველოში, რუსეთში და აშშ-ში.",
+      "logo": "/images/horoscope-logo.png",
+      "bkglogo": "/images/horoscope-logobkg.png",
+      "int": "home_horoscope",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Myastro.ge",
+          "description": "MYASTRO.GE — დღის ჰოროსკოპი და ასტროლოგია.",
+          "intDesc": "id1_desc_horoscope",
+          "url": "https://myastro.ge",
+          "logo": "/images/myastro-logo.png",
+          "preview": "/images/myastro-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "Horoskopi.ge",
+          "description": "HOROSKOPI.GE — ყოველდღიური ჰოროსკოპი.",
+          "intDesc": "id2_desc_horoscope",
+          "url": "https://horoskopi.ge",
+          "logo": "/images/horoskopi-logo.png",
+          "preview": "/images/horoskopi-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Funtime.ge",
+          "description": "FUNTIME.GE — გაიგე ყოველდღიური ჰოროსკოპი.",
+          "intDesc": "id3_desc_horoscope",
+          "url": "https://funtime.ge",
+          "logo": "/images/funtime-logo.png",
+          "preview": "/images/funtime-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Astroscope.ru",
+          "description": "ASTROSCOPE.RU — гороскопы и астрология в России.",
+          "intDesc": "id4_desc_horoscope",
+          "url": "https://astroscope.ru",
+          "logo": "/images/astroscope-logo.png",
+          "preview": "/images/astroscope-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "1001goroskop.ru",
+          "description": "1001GOROSKOP.RU — популярный сайт с гороскопами и предсказаниями.",
+          "intDesc": "id5_desc_horoscope",
+          "url": "https://1001goroskop.ru",
+          "logo": "/images/1001goroskop-logo.png",
+          "preview": "/images/1001goroskop-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Horoinsta.ru",
+          "description": "HOROINSTA.RU — гороскопы, совместимость и астрология.",
+          "intDesc": "id6_desc_horoscope",
+          "url": "https://horoinsta.ru",
+          "logo": "/images/horoinsta-logo.png",
+          "preview": "/images/horoinsta-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "Astrology.com",
+          "description": "ASTROLOGY.COM — один из самых известных сайтов США по астрологии и гороскопам.",
+          "intDesc": "id7_desc_horoscope",
+          "url": "https://www.astrology.com",
+          "logo": "/images/astrology-logo.png",
+          "preview": "/images/astrology-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "Horoscope.com",
+          "description": "HOROSCOPE.COM — ежедневные гороскопы и предсказания на английском языке.",
+          "intDesc": "id8_desc_horoscope",
+          "url": "https://www.horoscope.com",
+          "logo": "/images/horoscopecom-logo.png",
+          "preview": "/images/horoscopecom-preview.png"
+        },
+        {
+          "id": 9,
+          "title": "Cafeastrology.com",
+          "description": "CAFEASTROLOGY.COM — популярный англоязычный сайт о гороскопах и астрологии.",
+          "intDesc": "id9_desc_horoscope",
+          "url": "https://cafeastrology.com",
+          "logo": "/images/cafeastrology-logo.png",
+          "preview": "/images/cafeastrology-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "insurance",
+      "name": "დაზღვევა",
+      "description": "სადაზღვევო კომპანიები და სერვისები საქართველოში, რუსეთში და აშშ-ში.",
+      "logo": "/images/insurance-logo.png",
+      "bkglogo": "/images/insurance-logobkg.png",
+      "int": "home_insurance",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Aldagi.ge",
+          "description": "ALDAGI.GE — სადაზღვევო კომპანია ალდაგი.",
+          "intDesc": "id1_desc_insurance",
+          "url": "https://aldagi.ge",
+          "logo": "/images/aldagi-logo.png",
+          "preview": "/images/aldagi-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "Alpha.ge",
+          "description": "ALPHA.GE — სადაზღვევო კომპანია ალფა.",
+          "intDesc": "id2_desc_insurance",
+          "url": "https://alpha.ge",
+          "logo": "/images/alpha-logo.png",
+          "preview": "/images/alpha-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Mygpi.ge",
+          "description": "MYGPI.GE — ჯი პი აი დაზღვევა.",
+          "intDesc": "id3_desc_insurance",
+          "url": "https://mygpi.ge",
+          "logo": "/images/mygpi-logo.png",
+          "preview": "/images/mygpi-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Irao.ge",
+          "description": "IRAO.GE — სადაზღვევო კომპანია ირაო.",
+          "intDesc": "id4_desc_insurance",
+          "url": "https://irao.ge",
+          "logo": "/images/irao-logo.png",
+          "preview": "/images/irao-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "Imedil.ge",
+          "description": "IMEDIL.GE — ყველა დაზღვევა ერთ სივრცეში.",
+          "intDesc": "id5_desc_insurance",
+          "url": "https://imedil.ge",
+          "logo": "/images/imedil-logo.png",
+          "preview": "/images/imedil-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Ingos.ru",
+          "description": "INGOS.RU — Ингосстрах, одна из крупнейших страховых компаний России.",
+          "intDesc": "id6_desc_insurance",
+          "url": "https://ingos.ru",
+          "logo": "/images/ingos-logo.png",
+          "preview": "/images/ingos-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "Reso.ru",
+          "description": "RESO.RU — РЕСО-Гарантия, федеральная страховая компания.",
+          "intDesc": "id7_desc_insurance",
+          "url": "https://reso.ru",
+          "logo": "/images/reso-logo.png",
+          "preview": "/images/reso-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "Alfastrah.ru",
+          "description": "ALFASTRAH.RU — АльфаСтрахование, популярная российская страховая компания.",
+          "intDesc": "id8_desc_insurance",
+          "url": "https://alfastrah.ru",
+          "logo": "/images/alfastrah-logo.png",
+          "preview": "/images/alfastrah-preview.png"
+        },
+        {
+          "id": 9,
+          "title": "Geico.com",
+          "description": "GEICO.COM — ერთ-ერთი ყველაზე ცნობილი სადაზღვევო კომპანია აშშ-ში.",
+          "intDesc": "id9_desc_insurance",
+          "url": "https://www.geico.com",
+          "logo": "/images/geico-logo.png",
+          "preview": "/images/geico-preview.png"
+        },
+        {
+          "id": 10,
+          "title": "Progressive.com",
+          "description": "PROGRESSIVE.COM — ამერიკული სადაზღვევო კომპანია ავტო, სახლისა და ჯანმრთელობის დაზღვევისთვის.",
+          "intDesc": "id10_desc_insurance",
+          "url": "https://www.progressive.com",
+          "logo": "/images/progressive-logo.png",
+          "preview": "/images/progressive-preview.png"
+        },
+        {
+          "id": 11,
+          "title": "Statefarm.com",
+          "description": "STATEFARM.COM — ერთ-ერთი უმსხვილესი სადაზღვევო კომპანია აშშ-ში.",
+          "intDesc": "id11_desc_insurance",
+          "url": "https://www.statefarm.com",
+          "logo": "/images/statefarm-logo.png",
+          "preview": "/images/statefarm-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "forum",
+      "name": "ფორუმი",
+      "description": "ონლაინ ფორუმები საქართველოში, რუსეთში და აშშ-ში.",
+      "logo": "/images/forum-logo.png",
+      "bkglogo": "/images/forum-logobkg.png",
+      "int": "home_forum",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Forum.ge",
+          "description": "FORUM.GE — ნომერ პირველი თბილისის ფორუმი.",
+          "intDesc": "id1_desc_forum",
+          "url": "https://forum.ge",
+          "logo": "/images/forumge-logo.png",
+          "preview": "/images/forumge-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "Forumi.eu.org",
+          "description": "FORUMI.EU.ORG — ქართული ფორუმი.",
+          "intDesc": "id2_desc_forum",
+          "url": "https://forumi.eu.org",
+          "logo": "/images/forumi-logo.png",
+          "preview": "/images/forumi-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Forumhouse.ru",
+          "description": "FORUMHOUSE.RU — крупнейший российский форум о строительстве и ремонте.",
+          "intDesc": "id3_desc_forum",
+          "url": "https://forumhouse.ru",
+          "logo": "/images/forumhouse-logo.png",
+          "preview": "/images/forumhouse-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "4PDA.to",
+          "description": "4PDA.TO — самый известный российский IT-форум о гаджетах и технологиях.",
+          "intDesc": "id4_desc_forum",
+          "url": "https://4pda.to",
+          "logo": "/images/4pda-logo.png",
+          "preview": "/images/4pda-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "Reddit.com",
+          "description": "REDDIT.COM — ერთ-ერთი ყველაზე ცნობილი ამერიკული ფორუმი და სოციალური პლატფორმა.",
+          "intDesc": "id5_desc_forum",
+          "url": "https://www.reddit.com",
+          "logo": "/images/reddit-logo.png",
+          "preview": "/images/reddit-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Quora.com",
+          "description": "QUORA.COM — ამერიკული კითხვებისა და პასუხების ფორუმი.",
+          "intDesc": "id6_desc_forum",
+          "url": "https://www.quora.com",
+          "logo": "/images/quora-logo.png",
+          "preview": "/images/quora-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "airtickets",
+      "name": "ავიაბილეთები",
+      "description": "ავიაბილეთების შეძენა და დაჯავშნის სერვისები საქართველოში, აშშ-ში და რუსეთში.",
+      "logo": "/images/airtickets-logo.png",
+      "bkglogo": "/images/airtickets-logobkg.png",
+      "int": "home_airtickets",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Wizzair.com",
+          "description": "WIZZAIR.COM — ვიზიარის ბილეთები და განრიგი.",
+          "intDesc": "id1_desc_airtickets",
+          "url": "https://wizzair.com",
+          "logo": "/images/wizzair-logo.png",
+          "preview": "/images/wizzair-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "Fly.ge",
+          "description": "FLY.GE — ავიაბილეთების ყიდვა და დაჯავშნა ონლაინ.",
+          "intDesc": "id2_desc_airtickets",
+          "url": "https://fly.ge",
+          "logo": "/images/flyge-logo.png",
+          "preview": "/images/flyge-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Aviabiletebi.org",
+          "description": "AVIABILETEBI.ORG — იაფი ავიაბილეთების ონლაინ სერვისი.",
+          "intDesc": "id3_desc_airtickets",
+          "url": "https://aviabiletebi.org",
+          "logo": "/images/aviabiletebi-logo.png",
+          "preview": "/images/aviabiletebi-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Tickets.ge",
+          "description": "TICKETS.GE — ყველაზე მეტი ავიაბილეთები ერთ საიტზე.",
+          "intDesc": "id4_desc_airtickets",
+          "url": "https://tickets.ge",
+          "logo": "/images/ticketsge-logo.png",
+          "preview": "/images/ticketsge-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "Vanillasky.ge",
+          "description": "VANILLASKY.GE — შიდა ფრენები და ტურები საქართველოში.",
+          "intDesc": "id5_desc_airtickets",
+          "url": "https://vanillasky.ge",
+          "logo": "/images/vanillasky-logo.png",
+          "preview": "/images/vanillasky-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Aviasales.ru",
+          "description": "AVIASALES.RU — один из крупнейших российских сервисов поиска авиабилетов.",
+          "intDesc": "id6_desc_airtickets",
+          "url": "https://www.aviasales.ru",
+          "logo": "/images/aviasales-logo.png",
+          "preview": "/images/aviasales-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "Tutu.ru",
+          "description": "TUTU.RU — российский сервис для покупки авиабилетов и ж/д билетов.",
+          "intDesc": "id7_desc_airtickets",
+          "url": "https://www.tutu.ru",
+          "logo": "/images/tutu-logo.png",
+          "preview": "/images/tutu-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "Expedia.com",
+          "description": "EXPEDIA.COM — ერთ-ერთი ყველაზე დიდი ამერიკული პლატფორმა მოგზაურობებისა და ავიაბილეთებისთვის.",
+          "intDesc": "id8_desc_airtickets",
+          "url": "https://www.expedia.com",
+          "logo": "/images/expedia-logo.png",
+          "preview": "/images/expedia-preview.png"
+        },
+        {
+          "id": 9,
+          "title": "Kayak.com",
+          "description": "KAYAK.COM — ამერიკული პლატფორმა იაფი ავიაბილეთების მოსაძებნად.",
+          "intDesc": "id9_desc_airtickets",
+          "url": "https://www.kayak.com",
+          "logo": "/images/kayak-logo.png",
+          "preview": "/images/kayak-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "ai",
+      "name": "AI საიტები",
+      "description": "ხელოვნური ინტელექტის სერვისები და პლატფორმები საქართველოში, აშშ-ში და რუსეთში.",
+      "logo": "/images/ai-logo.png",
+      "bkglogo": "/images/ai-logobkg.png",
+      "int": "home_ai",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Mylingo.ge",
+          "description": "MYLINGO.GE — AI-ზე დაფუძნებული ინოვაციური აპლიკაცია უცხო ენების შესასწავლად.",
+          "intDesc": "id1_desc_ai",
+          "url": "https://mylingo.ge",
+          "logo": "/images/mylingo-logo.png",
+          "preview": "/images/mylingo-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "ChatGPT",
+          "description": "CHATGPT.COM — OpenAI-ის მიერ შემუშავებული დიდი ენობრივი მოდელი.",
+          "intDesc": "id2_desc_ai",
+          "url": "https://chatgpt.com",
+          "logo": "/images/chatgpt-logo.png",
+          "preview": "/images/chatgpt-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Gemini",
+          "description": "GEMINI.GOOGLE.COM — Google-ის უახლესი და ძლიერი ხელოვნური ინტელექტის მოდელი.",
+          "intDesc": "id3_desc_ai",
+          "url": "https://gemini.google.com",
+          "logo": "/images/gemini-logo.png",
+          "preview": "/images/gemini-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Grok",
+          "description": "GROK.COM — xAI-ის მიერ შექმნილი AI ჩათბოტი ილონ მასკისგან.",
+          "intDesc": "id4_desc_ai",
+          "url": "https://grok.com",
+          "logo": "/images/grok-logo.png",
+          "preview": "/images/grok-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "DeepSeek",
+          "description": "DEEPSEEK.COM — ჩინური ხელოვნური ინტელექტის კომპანია.",
+          "intDesc": "id5_desc_ai",
+          "url": "https://deepseek.com",
+          "logo": "/images/deepseek-logo.png",
+          "preview": "/images/deepseek-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Klingai.com",
+          "description": "KLINGAI.COM — AI ვიდეოგენერაციის პლატფორმა.",
+          "intDesc": "id6_desc_ai",
+          "url": "https://klingai.com",
+          "logo": "/images/klingai-logo.png",
+          "preview": "/images/klingai-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "Leonardo.Ai",
+          "description": "LEONARDO.AI — მოწინავე ხელოვნური ინტელექტი სურათების გენერაციისთვის.",
+          "intDesc": "id7_desc_ai",
+          "url": "https://leonardo.ai",
+          "logo": "/images/leonardo-logo.png",
+          "preview": "/images/leonardo-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "Doctorium.com",
+          "description": "DOCTORIUM.COM — შენი ციფრული სამედიცინო ასისტენტი.",
+          "intDesc": "id8_desc_ai",
+          "url": "https://doctorium.com",
+          "logo": "/images/doctorium-logo.png",
+          "preview": "/images/doctorium-preview.png"
+        },
+        {
+          "id": 9,
+          "title": "YandexGPT",
+          "description": "YANDEXGPT — Яндекс-ის AI მოდელი ტექსტის გენერაციისთვის.",
+          "intDesc": "id9_desc_ai",
+          "url": "https://ya.ru/gpt",
+          "logo": "/images/yandexgpt-logo.png",
+          "preview": "/images/yandexgpt-preview.png"
+        },
+        {
+          "id": 10,
+          "title": "Sber Salut AI",
+          "description": "SBER SALUT — Сбер-ის ხელოვნური ინტელექტის პლატფორმა.",
+          "intDesc": "id10_desc_ai",
+          "url": "https://salut.ai",
+          "logo": "/images/salut-logo.png",
+          "preview": "/images/salut-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "fashion",
+      "name": "Мода",
+      "description": "Модные тренды, коллекции и советы по стилю.",
+      "intDesc": "home_apps",
+      "logo": "/images/fashion-logo.png",
+      "bkglogo": "/images/fashion-logobkg.png",
+      "int": "home_fashion",
+      "sites": [
+        {
+          "id": 1,
+          "title": "Lcwaikiki.ge",
+          "description": "Грузинский онлайн-магазин популярного турецкого бренда LC Waikiki.",
+          "intDesc": "id1_desc_fashion",
+          "url": "https://www.lcwaikiki.ge/",
+          "logo": "/images/lcwaikiki-logo.png",
+          "preview": "/images/lcwaikiki-preview.png"
+        },
+        {
+          "id": 2,
+          "title": "LTB.ge",
+          "description": "Официальный грузинский сайт бренда LTB: джинсы, одежда и аксессуары.",
+          "intDesc": "id2_desc_fashion",
+          "url": "https://ltb.ge/",
+          "logo": "/images/ltb-logo.png",
+          "preview": "/images/ltb-preview.png"
+        },
+        {
+          "id": 3,
+          "title": "Bata.ge",
+          "description": "Международный бренд обуви и аксессуаров, представленный в Грузии.",
+          "intDesc": "id3_desc_fashion",
+          "url": "https://icrshop.ge/",
+          "logo": "/images/bata-logo.png",
+          "preview": "/images/bata-preview.png"
+        },
+        {
+          "id": 4,
+          "title": "Zara.com",
+          "description": "Международный бренд модной одежды и аксессуаров.",
+          "intDesc": "id4_desc_fashion",
+          "url": "https://www.zara.com/",
+          "logo": "/images/zara-logo.png",
+          "preview": "/images/zara-preview.png"
+        },
+        {
+          "id": 5,
+          "title": "HM.com",
+          "description": "Шведский бренд H&M: доступная мода для женщин, мужчин и детей.",
+          "intDesc": "id5_desc_fashion",
+          "url": "https://www.hm.com/",
+          "logo": "/images/hm-logo.png",
+          "preview": "/images/hm-preview.png"
+        },
+        {
+          "id": 6,
+          "title": "Asos.com",
+          "description": "Один из крупнейших международных онлайн-магазинов одежды и аксессуаров.",
+          "intDesc": "id6_desc_fashion",
+          "url": "https://www.asos.com/",
+          "logo": "/images/asos-logo.png",
+          "preview": "/images/asos-preview.png"
+        },
+        {
+          "id": 7,
+          "title": "Farfetch.com",
+          "description": "Международная платформа для люксовой моды: бренды и дизайнеры со всего мира.",
+          "intDesc": "id7_desc_fashion",
+          "url": "https://www.farfetch.com/",
+          "logo": "/images/farfetch-logo.png",
+          "preview": "/images/farfetch-preview.png"
+        },
+        {
+          "id": 8,
+          "title": "Nike.com",
+          "description": "Международный бренд спортивной одежды, обуви и аксессуаров.",
+          "intDesc": "id8_desc_fashion",
+          "url": "https://www.nike.com/",
+          "logo": "/images/nike-logo.png",
+          "preview": "/images/nike-preview.png"
+        },
+        {
+          "id": 9,
+          "title": "Adidas.com",
+          "description": "Всемирно известный бренд спортивной одежды и обуви.",
+          "intDesc": "id9_desc_fashion",
+          "url": "https://www.adidas.com/",
+          "logo": "/images/adidas-logo.png",
+          "preview": "/images/adidas-preview.png"
+        },
+        {
+          "id": 10,
+          "title": "Lamoda.ru",
+          "description": "Крупнейший российский онлайн-магазин моды: одежда, обувь и аксессуары.",
+          "intDesc": "id10_desc_fashion",
+          "url": "https://www.lamoda.ru/",
+          "logo": "/images/lamoda-logo.png",
+          "preview": "/images/lamoda-preview.png"
+        },
+        {
+          "id": 11,
+          "title": "Wildberries.ru",
+          "description": "Один из самых популярных российских маркетплейсов с одеждой и обувью.",
+          "intDesc": "id11_desc_fashion",
+          "url": "https://www.wildberries.ru/",
+          "logo": "/images/wildberries-logo.png",
+          "preview": "/images/wildberries-preview.png"
+        },
+        {
+          "id": 12,
+          "title": "Ozon.ru",
+          "description": "Крупный маркетплейс, включая раздел с модой, одеждой и аксессуарами.",
+          "intDesc": "id12_desc_fashion",
+          "url": "https://www.ozon.ru/category/odezhda-obuv-i-aksessuary-7500/",
+          "logo": "/images/ozon-logo.png",
+          "preview": "/images/ozon-preview.png"
+        },
+        {
+          "id": 13,
+          "title": "KupiVIP.ru",
+          "description": "Российский онлайн-аутлет брендовой одежды и аксессуаров.",
+          "intDesc": "id13_desc_fashion",
+          "url": "https://kupivip.ru/",
+          "logo": "/images/kupivip-logo.png",
+          "preview": "/images/kupivip-preview.png"
+        }
+      ]
+    },
+    {
+      "slug": "news",
+      "name": "Новости",
+      "description": "Свежие новости России и мира.",
+      "logo": "/images/news-logo.png",
+      "bkglogo": "/images/news-logobkg.png",
+      "int": "home_news",
+      "sites": [
+        {
+          "id": 7,
+          "title": "Lenta.ru",
+          "description": "Ежедневные новости и аналитика.",
+          "intDesc": "home_apps",
+          "url": "https://lenta.ru",
+          "logo": "/images/lenta-logo.png"
+        },
+        {
+          "id": 8,
+          "title": "BBC",
+          "description": "Мировые новости на английском языке.",
+          "intDesc": "home_apps",
+          "url": "https://www.bbc.com",
+          "logo": "/images/bbc-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "search",
+      "name": "Поисковики",
+      "description": "Лучшие поисковые системы для любых запросов.",
+      "logo": "/images/search-logo.png",
+      "bkglogo": "/images/search-logobkg.png",
+      "int": "home_search",
+      "sites": [
+        {
+          "id": 9,
+          "title": "Google",
+          "description": "Самый популярный поисковик в мире.",
+          "intDesc": "home_apps",
+          "url": "https://www.google.com",
+          "logo": "/images/google-logo.png"
+        },
+        {
+          "id": 10,
+          "title": "Яндекс",
+          "description": "Российский поисковик с дополнительными сервисами.",
+          "intDesc": "home_apps",
+          "url": "https://yandex.ru",
+          "logo": "/images/yandex-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "tv",
+      "name": "Онлайн ТВ",
+      "description": "Смотрите ТВ и фильмы онлайн.",
+      "logo": "/images/tv-logo.png",
+      "bkglogo": "/images/tv-logobkg.png",
+      "int": "home_tv",
+      "sites": [
+        {
+          "id": 11,
+          "title": "IVI",
+          "description": "Фильмы и сериалы в высоком качестве.",
+          "intDesc": "home_apps",
+          "url": "https://www.ivi.ru",
+          "logo": "/images/ivi-logo.png"
+        },
+        {
+          "id": 12,
+          "title": "Okko",
+          "description": "Онлайн-кинотеатр с новинками.",
+          "intDesc": "home_apps",
+          "url": "https://okko.tv",
+          "logo": "/images/okko-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "name": "Учёба",
+      "description": "Онлайн-курсы и образовательные платформы.",
+      "logo": "/images/education-logo.png",
+      "bkglogo": "/images/education-logobkg.png",
+      "int": "home_education",
+      "sites": [
+        {
+          "id": 13,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/coursera-logo.png"
+        },
+        {
+          "id": 14,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "social",
+      "name": "Социальные сети",
+      "description": "Социальные сети.",
+      "logo": "/images/social-logo.png",
+      "bkglogo": "/images/social-logobkg.png",
+      "int": "home_social",
+      "sites": [
+        {
+          "id": 14,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/coursera-logo.png"
+        },
+        {
+          "id": 15,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "music",
+      "name": "Музика",
+      "description": "Музика.",
+      "logo": "/images/music-logo.png",
+      "bkglogo": "/images/music-logobkg.png",
+      "int": "home_music",
+      "sites": [
+        {
+          "id": 16,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/music-logo.png"
+        },
+        {
+          "id": 17,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "games",
+      "name": "Игры",
+      "description": "Игры.",
+      "logo": "/images/games-logo.png",
+      "bkglogo": "/images/games-logobkg.png",
+      "int": "home_games",
+      "sites": [
+        {
+          "id": 18,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/games-logo.png"
+        },
+        {
+          "id": 19,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "medicine",
+      "name": "Здоровье",
+      "description": "Здоровье.",
+      "logo": "/images/medicine-logo.png",
+      "bkglogo": "/images/medicine-logobkg.png",
+      "int": "home_medicine",
+      "sites": [
+        {
+          "id": 20,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/medicine-logo.png"
+        },
+        {
+          "id": 21,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "Restaurants",
+      "name": "Рестораны",
+      "description": "Рестораны.",
+      "logo": "/images/restaurants-logo.png",
+      "bkglogo": "/images/restaurants-logobkg.png",
+      "int": "home_restaurants",
+      "sites": [
+        {
+          "id": 20,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/restaurants-logo.png"
+        },
+        {
+          "id": 21,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "cars",
+      "name": "Машины",
+      "description": "Машины.",
+      "logo": "/images/cars-logo.png",
+      "bkglogo": "/images/cars-logobkg.png",
+      "int": "home_cars",
+      "sites": [
+        {
+          "id": 20,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/cars-logo.png"
+        },
+        {
+          "id": 21,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "construction",
+      "name": "Строительство",
+      "description": "Строительство.",
+      "logo": "/images/construction-logo.png",
+      "bkglogo": "/images/construction-logobkg.png",
+      "int": "home_construction",
+      "sites": [
+        {
+          "id": 20,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/construction-logo.png"
+        },
+        {
+          "id": 21,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "Hunting and fishing",
+      "name": "Охота и рыбалка",
+      "description": "Охота и рыбалка.",
+      "logo": "/images/hunting-logo.png",
+      "bkglogo": "/images/hunting-logobkg.png",
+      "int": "home_hunting",
+      "sites": [
+        {
+          "id": 20,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/hunting-logo.png"
+        },
+        {
+          "id": 21,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "Parcels",
+      "name": "Посылки",
+      "description": "Посылки.",
+      "logo": "/images/parcels-logo.png",
+      "bkglogo": "/images/parcels-logobkg.png",
+      "int": "home_parcels",
+      "sites": [
+        {
+          "id": 20,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/parcels-logo.png"
+        },
+        {
+          "id": 21,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "Real estate",
+      "name": "Недвижимость",
+      "description": "Недвижимость.",
+      "logo": "/images/reals-logo.png",
+      "bkglogo": "/images/reals-logobkg.png",
+      "int": "home_real",
+      "sites": [
+        {
+          "id": 20,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/reals-logo.png"
+        },
+        {
+          "id": 21,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "weather",
+      "name": "Погода",
+      "description": "Погода.",
+      "logo": "/images/weather-logo.png",
+      "bkglogo": "/images/weather-logobkg.png",
+      "int": "home_weather",
+      "sites": [
+        {
+          "id": 20,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/weather-logo.png"
+        },
+        {
+          "id": 21,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "Employment",
+      "name": "Трудоустройство",
+      "description": "Трудоустройство.",
+      "logo": "/images/employment-logo.png",
+      "bkglogo": "/images/employment-logobkg.png",
+      "int": "home_employment",
+      "sites": [
+        {
+          "id": 20,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/employment-logo.png"
+        },
+        {
+          "id": 21,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "Shops",
+      "name": "Магазины",
+      "description": "Магазины.",
+      "logo": "/images/shops-logo.png",
+      "bkglogo": "/images/shops-logobkg.png",
+      "int": "home_shops",
+      "sites": [
+        {
+          "id": 20,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/shops-logo.png"
+        },
+        {
+          "id": 21,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "Cooking",
+      "name": "кулинария",
+      "description": "кулинария.",
+      "logo": "/images/cooking-logo.png",
+      "bkglogo": "/images/cooking-logobkg.png",
+      "int": "home_cooking",
+      "sites": [
+        {
+          "id": 20,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/shops-logo.png"
+        },
+        {
+          "id": 21,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "Applications",
+      "name": "Приложения",
+      "description": "Приложения.",
+      "logo": "/images/apps-logo.png",
+      "bkglogo": "/images/apps-logobkg.png",
+      "int": "home_apps",
+      "sites": [
+        {
+          "id": 20,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/shops-logo.png"
+        },
+        {
+          "id": 21,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "Torrent Sites",
+      "name": "Торрент Сайти",
+      "description": "Торрент Сайти.",
+      "logo": "/images/torrent-logo.png",
+      "bkglogo": "/images/torrent-logobkg.png",
+      "int": "home_torrent",
+      "sites": [
+        {
+          "id": 20,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/shops-logo.png"
+        },
+        {
+          "id": 21,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    },
+    {
+      "slug": "Adult",
+      "name": "18+",
+      "description": "18+.",
+      "logo": "/images/adult-logo.png",
+      "bkglogo": "/images/adult-logobkg.png",
+      "int": "home_adult",
+      "sites": [
+        {
+          "id": 20,
+          "title": "Coursera",
+          "description": "Курсы от ведущих университетов.",
+          "intDesc": "home_apps",
+          "url": "https://www.coursera.org",
+          "logo": "/images/shops-logo.png"
+        },
+        {
+          "id": 21,
+          "title": "Stepik",
+          "description": "Бесплатные курсы по программированию и наукам.",
+          "intDesc": "home_apps",
+          "url": "https://stepik.org",
+          "logo": "/images/stepik-logo.png"
+        }
+      ]
+    }
+  ]
+}
